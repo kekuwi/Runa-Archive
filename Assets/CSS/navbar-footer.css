@@ -77,12 +77,12 @@ a img{
 /*////////////////////////////// footer ///////////////////////////////*/
 /*////////////////////////////////////////////////////////////////////*/
 h5{
-    color: var(--text-50);
+    color: var(--text-900);
     font-weight: 600;
     height: auto;
 }
 footer{
-    background-color: var(--background-900);
+    background-color: var(--background-50);
     width: 100%;
     justify-content: center;
     padding: 2rem 0;
@@ -92,6 +92,7 @@ footer{
     margin: 16px 0;
 }
 footer a{
+    color: var(--text-700);
     margin: 8px;
 }
 
