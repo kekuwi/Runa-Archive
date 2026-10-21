@@ -31,29 +31,20 @@
     <script src="Assets/JS/category.js"></script>
     
     <section class="flex flex-center">
-        <div class="main flex flex-center flex-column">
-            <div class="category">
-                <div onclick="categoryDropDown()" class="category-button flex flex-row flex-space">
+        <div class="main flex">
+            <div class="island">
+                <div class="category-island">
                     <h2>Category</h2>
-                    <i class="fa-solid fa-chevron-down"></i>
-                </div>
-                <div id="categoryDropDown" class="category-list">
                     <a onclick="location.href='./2D'" class="category-item">2D</a>
                     <a onclick="location.href='./3D'" class="category-item">3D</a>
                     <a onclick="location.href='./Assets'" class="category-item">Assets</a>
                     <a onclick="location.href='./Background'" class="category-item">Background</a>
                 </div>
-            </div>
-            <div class="filter flex flex-row flex-left">
-                <h3 class="filter-text" onclick="filterPopUp()" style="cursor: pointer;">Filters: </h3>
-                <p id="selected-filter"></p>
-                <div class="filter-popup hide" id="filter-popup">
-                    <div class="filter-overlay" onclick="filterPopUp()"></div>
-                    <div class="filter-list flex flex-column" id="filter-list">
-                    </div>
+                <div class="filter-island">
+                    <h2>Tags</h2>
+                    <div id="filter-island-list"></div>
                 </div>
             </div>
-            <hr>
             <div class="list flex flex-row" id="list"></div>
         </div>
     </section>
