@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Runa's Archive - All</title>
+
+    <link rel="stylesheet" href="Assets/CSS/reset.css">
+    <link rel="stylesheet" href="Assets/CSS/navbar-footer.css">
+    <link rel="stylesheet" href="Assets/CSS/2D.css">
+
+    <script src="https://kit.fontawesome.com/d14c9cf822.js" crossorigin="anonymous"></script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="Assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="Assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="Assets/favicon/site.webmanifest">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BLTHBY6S85"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-BLTHBY6S85');
+    </script>
+</head>
+<body>
+    <script src="Assets/JS/navbar.js"></script>
+    <script src="Assets/JS/dark-mode.js"></script>
+
+    <section>
+        <div class="main">
+            <nav class="sidebar" aria-label="Categories and filters">
+                <a href="./All" class="category-item" aria-current="page">All</a>
+                <a href="./2D" class="category-item">2D</a>
+                <a href="./3D" class="category-item">3D</a>
+                <a href="./Assets" class="category-item">Assets</a>
+                <a href="./Background" class="category-item">Backgrounds</a>
+            </nav>
+            <div class="content">
+                <div class="search">
+                    <input type="search" id="search" class="search-input" placeholder="Search everything" aria-label="Search everything">
+                </div>
+                <p id="result-count" role="status"></p>
+                <div class="list" id="list"></div>
+                <button type="button" class="clear-button hide" id="show-more"></button>
+                <div class="list-message hide" id="list-message">
+                    <p id="list-message-text"></p>
+                    <button type="button" class="clear-button" id="clear-filter">Clear search</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="flex">
+        <div class="flex flex-row" id="footer">
+            <script src="Assets/JS/footer.js"></script>
+        </div>
+    </footer>
+    
+    <script src="Assets/JS/filter.js"></script>
+    <script src="Assets/JS/List.js"></script>
+    <script>createList('https://raw.githubusercontent.com/kekuwi/RA-Edit/main/2D.json', 'https://raw.githubusercontent.com/kekuwi/RA-Edit/main/3D.json', 'https://raw.githubusercontent.com/kekuwi/RA-Edit/main/Assets.json', 'https://raw.githubusercontent.com/kekuwi/RA-Edit/main/Background.json')</script>
+</body>
+</html>

@@ -36,8 +36,12 @@
         <script src="Assets/JS/dark-mode.js"></script>
 
         <section class="hero flex flex-center">
-            <div class="hero-container flex flex-column flex-between">
+            <div class="hero-container">
                 <h1>Runa's Archive</h1>
+                <form class="hero-search flex flex-row" action="./All" role="search">
+                    <input type="search" name="q" placeholder="Try &quot;overlay&quot;" aria-label="Search everything">
+                    <button type="submit">Search</button>
+                </form>
                 <div>
                     <h3>Free to Use Vtuber</h3>
                     <div class="scroll-text">
@@ -55,43 +59,34 @@
         </section>
 
         <section class="category flex flex-center flex-column">
-            <h2 id="category">Category</h2>
+            <h2 id="category">What are you looking for?</h2>
             <div class="category-container flex flex-row">
-                <a href="./2D" class="item-category">
+                <a href="./2D" class="item-category item-2d">
                     <div class="item-category-gradient"></div>
                     <img src="https://cdn.akamai.steamstatic.com/steam/apps/1325860/extras/steam_akari_gif.gif?t=1682724343" alt="Vtube Studio Mascot gif">
-                    <p>2D</p>
+                    <p>2D <span>Live2D apps, PNGTubers, face tracking</span></p>
                 </a>
-                <a href="./3D" class="item-category">
+                <a href="./3D" class="item-category item-3d">
                     <div class="item-category-gradient"></div>
                     <img src="https://www.vseeface.icu/assets/img/VSeeFaceScreenshot.png" alt="Vseeface official UI">
-                    <p>3D</p>
+                    <p>3D <span>VRM apps, body tracking, model makers</span></p>
                 </a>
-                <a href="./Assets" class="item-category">
+                <a href="./Assets" class="item-category item-assets">
                     <div class="item-category-gradient"></div>
                     <img src="https://7mcproductions.com/wp-content/uploads/2022/03/pregnancy-test-300x300.png?crop=1" alt="Pregnancy Announcemnet">
-                    <p>Assets</p>
+                    <p>Assets <span>Overlays, props, way too much furniture</span></p>
                 </a>
-                <a href="./Background" class="item-category">
+                <a href="./Background" class="item-category item-background">
                     <div class="item-category-gradient"></div>
                     <img src="https://lookimg.com/images/2025/12/22/Z0Adpg.png" alt="Background wall">
-                    <p>Background</p>
-                </a>
-                <a class="item-category">
-                    <div class="item-category-gradient"></div>
-                    <img style="background-color: rgb(202, 202, 202);" src="https://cdn-icons-png.freepik.com/512/8090/8090268.png" alt="Work In Progress Sign">
-                    <p>WIP</p>
-                </a>
-                <a class="item-category">
-                    <div class="item-category-gradient"></div>
-                    <img style="background-color: rgb(202, 202, 202);" src="https://cdn-icons-png.freepik.com/512/8090/8090268.png" alt="Work In Progress Sign">
-                    <p>WIP</p>
+                    <p>Backgrounds <span>Something nicer than your wall</span></p>
                 </a>
             </div>
+            <p class="more">More categories are on the way.</p>
         </section>
 
         <section class="about flex flex-center flex-column">
-            <h2>Special Thanks to all the creator out there that made this Project Possible </h2>
+            <h2>Thank you to every creator in here. There's no archive without the things you made.</h2>
         </section>
 
 

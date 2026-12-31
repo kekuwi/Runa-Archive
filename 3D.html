@@ -27,35 +27,34 @@
 <body>
     <script src="Assets/JS/navbar.js"></script>
     <script src="Assets/JS/dark-mode.js"></script>
-    <script src="Assets/JS/category.js"></script>
 
     <script src="https://kit.fontawesome.com/d14c9cf822.js" crossorigin="anonymous"></script>
 
-    <section class="flex flex-center">
-        <div class="main flex flex-center flex-column">
-            <div class="category">
-                <div onclick="categoryDropDown()" class="category-button flex flex-row flex-space">
-                    <h2>Category</h2>
-                    <i class="fa-solid fa-chevron-down"></i>
+    <section>
+        <div class="main">
+            <nav class="sidebar" aria-label="Categories and filters">
+                <a href="./All" class="category-item">All</a>
+                <a href="./2D" class="category-item">2D</a>
+                <a href="./3D" class="category-item" aria-current="page">3D</a>
+                <details class="tags" id="tags" open>
+                    <summary id="tags-title">Filter</summary>
+                    <div id="tag-list"></div>
+                </details>
+                <a href="./Assets" class="category-item">Assets</a>
+                <a href="./Background" class="category-item">Backgrounds</a>
+            </nav>
+            <div class="content">
+                <div class="search">
+                    <input type="search" id="search" class="search-input" placeholder="Search 3D stuff" aria-label="Search 3D stuff">
                 </div>
-                <div id="categoryDropDown" class="category-list">
-                    <a onclick="location.href='./2D'" class="category-item">2D</a>
-                    <a onclick="location.href='./3D'" class="category-item">3D</a>
-                    <a onclick="location.href='./Assets'" class="category-item">Assets</a>
-                    <a onclick="location.href='./Background'" class="category-item">Background</a>
+                <p id="result-count" role="status"></p>
+                <div class="list" id="list"></div>
+                <button type="button" class="clear-button hide" id="show-more"></button>
+                <div class="list-message hide" id="list-message">
+                    <p id="list-message-text"></p>
+                    <button type="button" class="clear-button" id="clear-filter">Clear search</button>
                 </div>
             </div>
-            <div class="filter flex flex-row flex-left">
-                <h3 class="filter-text" onclick="filterPopUp()" style="cursor: pointer;">Filters: </h3>
-                <p id="selected-filter"></p>
-                <div class="filter-popup hide" id="filter-popup">
-                    <div class="filter-overlay" onclick="filterPopUp()"></div>
-                    <div class="filter-list flex flex-column" id="filter-list">
-                    </div>
-                </div>
-            </div>
-            <hr>
-            <div class="list flex flex-row" id="list"></div>
         </div>
     </section>
 
