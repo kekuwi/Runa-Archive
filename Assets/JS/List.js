@@ -26,10 +26,10 @@ const detailsReady = getJson("Assets/details.json").then((more) => details = mor
 // one short line under the group names that need it
 const groupNotes = {
     "Tracking": "moves your character when you move",
-    "PNG Tubing": "just pictures that react to your mic. easiest way in",
-    "Making": "get yourself a character",
+    "PNG Tubing": "just pictures that react to your mic",
+    "Making": "make or edit a character",
     "Hand/keyboard tracking": "shows your hands while you play",
-    "Throwing system": "chat bullies you",
+    "Throwing system": "chat throws stuff at you",
 };
 
 async function getItems(name) {
@@ -41,20 +41,17 @@ async function getItems(name) {
     });
 };
 
-// same tags together. Good first picks on top, outdated and dead ones at the bottom
+// same tags together. Dead links go last in their group
 function sortItems(list, listName) {
     let groups = new Map();
     for (const i of list) {
         if (!groups.has(i.Tags)) groups.set(i.Tags, []);
         groups.get(i.Tags).push(i);
     };
-    let place = (i) => {
-        let more = details[i.Url] || {};
-        return more.dead ? 2 : more.old ? 1 : more.pick ? -1 : 0;
-    };
+    let isDead = (i) => Boolean((details[i.Url] || {}).dead);
     return [...groups.values()]
         .sort((a, b) => (a.length === 1) - (b.length === 1))
-        .flatMap((group) => group.sort((a, b) => place(a) - place(b)))
+        .flatMap((group) => group.sort((a, b) => isDead(a) - isDead(b)))
         .map((i) => ({...i, Group: groups.get(i.Tags).length === 1 ? "Odds and ends" : i.Tags, List: listName}));
 };
 

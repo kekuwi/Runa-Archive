@@ -5,21 +5,18 @@
         "runs": "Windows"
     },
     "https://store.steampowered.com/app/420680/FaceRig_Live2D_Module/": {
-        "about": "Live2D add-on for the old FaceRig. Get Animaze instead.",
+        "about": "Live2D add-on for FaceRig. Animaze is the newer app.",
         "runs": "Windows",
-        "note": "Steam showed no price when checked, so it may not be sold anymore. Animaze is the newer app.",
-        "old": true
+        "note": "Steam showed no price when checked, so it may not be sold anymore. Animaze is the newer app."
     },
     "https://store.steampowered.com/app/1218010/HGFaceDD/": {
         "about": "Webcam moves your character's face. May not be sold anymore.",
         "runs": "Windows",
-        "note": "Steam showed no price when checked, so it may not be sold anymore.",
-        "old": true
+        "note": "Steam showed no price when checked, so it may not be sold anymore."
     },
     "https://note.com/clocknote/n/n0635fc72420e": {
-        "about": "Face tracking for Live2D. Old, from 2020.",
-        "runs": "Windows, Mac",
-        "old": true
+        "about": "Face tracking for Live2D. From 2020.",
+        "runs": "Windows, Mac"
     },
     "https://store.steampowered.com/app/1279610/PrprLive/": {
         "about": "Live2D face tracking that's easy on your CPU.",
@@ -33,16 +30,15 @@
         "note": "The site is in Japanese."
     },
     "https://store.steampowered.com/app/1801480/VTmini/": {
-        "about": "Tiny streaming setup for weak PCs.",
+        "about": "Small streaming setup for cheap hardware.",
         "cost": "Free",
         "runs": "Windows"
     },
     "https://denchisoft.com/": {
-        "about": "The one most people use for Live2D. Webcam or phone.",
+        "about": "Live2D tracking. Webcam or phone.",
         "cost": "Free, paying removes the watermark",
         "runs": "Windows, Mac, iPhone, Android",
-        "note": "Live2D models only. It can't open VRoid or VRM characters.",
-        "pick": true
+        "note": "Live2D models only. It can't open VRoid or VRM characters."
     },
     "https://store.steampowered.com/app/1207050/VUPVTuber_Maker_Animation_MMDLive2D__facial_capture/": {
         "about": "Face and body tracking. Live2D and 3D. Collabs too.",
@@ -50,15 +46,13 @@
         "runs": "Windows"
     },
     "https://www.live2d.com/en/download/cubism/": {
-        "about": "Where Live2D models get rigged. Hard to learn.",
+        "about": "Where Live2D models get rigged. Takes time to learn.",
         "cost": "42-day trial of PRO",
         "note": "You don't need this if you're using a model someone else made."
     },
     "https://kyuppin.itch.io/vtuber-kit": {
         "about": "Build a model from parts, go live. Tracking's built in.",
-        "runs": "Windows, Mac, Linux",
-        "note": "Good if you want your own look without paying for a custom model.",
-        "pick": true
+        "runs": "Windows, Mac, Linux"
     },
     "https://inochi2d.com/": {
         "about": "Free, open source Live2D alternative. Rig and perform.",
@@ -76,7 +70,7 @@
         "note": "Tested with Xbox One and PS4 controllers. No support promised."
     },
     "https://sadwhale-studios.itch.io/spud-tablet": {
-        "about": "A hand that follows your pen. Good for art streams.",
+        "about": "A hand that follows your pen. For drawing streams.",
         "cost": "Pay what you want",
         "runs": "Windows",
         "note": "No support promised."
@@ -87,7 +81,7 @@
         "runs": "Windows, Mac, Linux"
     },
     "https://typeou.itch.io/karasubonk": {
-        "about": "Same idea, cheaper. Twitch chat throws pictures at you.",
+        "about": "Twitch chat throws pictures at you.",
         "cost": "Pay what you want",
         "runs": "Windows",
         "note": "Made for VTube Studio."
@@ -103,18 +97,15 @@
         "note": "Uses AI for tracking and speech, all running on your own PC."
     },
     "https://veado.tube/": {
-        "about": "Picture swaps when you talk. Start with the free mini one.",
+        "about": "Picture swaps when you talk. The mini version is free.",
         "cost": "Sold on itch.io and Steam",
         "runs": "Windows, Mac, Linux",
-        "note": "The smaller version, veadotube mini, is free to download on itch.io. It's enough for a first avatar.",
-        "pick": true
+        "note": "The smaller version, veadotube mini, is free to download on itch.io. It's enough for a first avatar."
     },
     "https://kaiakairos.itch.io/pngtuber-plus/": {
         "about": "Stack PNGs, it bounces and blinks when you talk.",
         "cost": "Pay what you want",
-        "runs": "Windows, Mac, Linux",
-        "note": "Easy first app if you can draw or edit pictures.",
-        "pick": true
+        "runs": "Windows, Mac, Linux"
     },
     "https://risunz.itch.io/gazo-tuber": {
         "about": "Lights up when you talk, like Discord. Scream and it shakes.",
@@ -127,7 +118,7 @@
         "runs": "Windows, Linux"
     },
     "https://landie.land/shop/sammi-extensions/landitube/": {
-        "about": "PNGTuber setup inside SAMMI. Beta, breaks on OBS 31.",
+        "about": "PNGTuber setup inside SAMMI. Beta, has problems on OBS 31.",
         "cost": "Free",
         "note": "Still a beta. The maker says OBS 31 has problems with it."
     },
@@ -144,8 +135,7 @@
     "https://www.facecam.ai/pngtuber-maker": {
         "about": "Make a PNGTuber in your browser. Nothing to install.",
         "cost": "Free, no sign up",
-        "runs": "Any browser",
-        "note": "The quickest way to see what this feels like."
+        "runs": "Any browser"
     },
     "https://store.steampowered.com/app/871170/3tene/": {
         "about": "Webcam moves your VRM. Mouth follows your mic.",
@@ -153,10 +143,9 @@
         "runs": "Windows, Mac"
     },
     "https://store.steampowered.com/app/274920/": {
-        "about": "The old one, from 2015. Get Animaze instead.",
+        "about": "Webcam avatar app from 2015. Animaze is the newer one.",
         "runs": "Windows",
-        "note": "Steam talks about it in the past tense. Animaze is the newer app.",
-        "old": true
+        "note": "Steam talks about it in the past tense. Animaze is the newer app."
     },
     "https://facevtuber.com/": {
         "about": "3D tracking in your browser. Bring your own model.",
@@ -187,16 +176,14 @@
         "note": "Newest features go to paying supporters first."
     },
     "https://vovola.wixsite.com/website": {
-        "about": "Webcam moves your VRM. Not updated since 2021.",
-        "note": "The site is in Japanese and its last listed updates are from 2021.",
-        "old": true
+        "about": "Webcam moves your VRM. Last listed update is from 2021.",
+        "note": "The site is in Japanese and its last listed updates are from 2021."
     },
     "https://www.vseeface.icu/": {
-        "about": "Free, light, just works. The safe pick for 3D on a weak PC.",
+        "about": "Webcam tracking for 3D. Light on weak PCs.",
         "cost": "Free",
         "runs": "Windows 8 or newer",
-        "note": "Light on weaker PCs. Its last new features came in 2023. Export your model as VRM 0.0, not 1.0.",
-        "pick": true
+        "note": "Light on weaker PCs. Its last new features came in 2023. Export your model as VRM 0.0, not 1.0."
     },
     "https://store.steampowered.com/app/1368950/VTuber_Maker/": {
         "about": "3D character from a webcam. Avatars included.",
@@ -216,9 +203,7 @@
     "https://vroid.com/en/studio": {
         "about": "Make your own 3D character. Sliders, no 3D skills needed.",
         "cost": "Free",
-        "runs": "Windows, Mac",
-        "note": "Start here if you want a 3D character.",
-        "pick": true
+        "runs": "Windows, Mac"
     },
     "https://booth.pm/ja/items/1025226": {
         "about": "Turns a VRM into a VRChat avatar. And back.",
@@ -241,37 +226,15 @@
         "note": "It's called mtion worlds now."
     },
     "https://store.steampowered.com/app/2079120/Warudo/": {
-        "about": "3D studio. Tracking, props, chat reactions. Good first pick.",
+        "about": "3D studio. Tracking, props, chat reactions.",
         "cost": "Free for personal use",
         "runs": "Windows",
-        "note": "A good first 3D app. Opens VRM 0.0 and 1.0. Hand tracking needs a stronger PC.",
-        "pick": true
+        "note": "Opens VRM 0.0 and 1.0. Hand tracking needs a stronger PC."
     },
     "https://live3d.io/": {
         "about": "A pack of VTuber apps. 3D character, effects, virtual camera.",
         "cost": "Free download",
         "runs": "Windows"
-    },
-    "https://malaybaku.github.io/VMagicMirror/en/": {
-        "about": "Your model types when you type. No camera needed.",
-        "cost": "Free, paid edition optional",
-        "runs": "Windows"
-    },
-    "https://github.com/ExpiredPopsicle/SnekStudio": {
-        "about": "Open source VRM tracking. Still alpha, expect bugs.",
-        "cost": "Free",
-        "runs": "Windows, Linux",
-        "note": "Still an alpha, so expect rough edges."
-    },
-    "https://docs.slimevr.dev/": {
-        "about": "Full body tracking. You have to buy the trackers.",
-        "cost": "Free app, trackers cost money",
-        "note": "Needs at least 5 trackers. Skip this when you're starting out."
-    },
-    "https://vrm-addon-for-blender.info/en-us/": {
-        "about": "Edit VRM models in Blender.",
-        "cost": "Free",
-        "runs": "Blender 2.93 or newer"
     },
     "https://ko-fi.com/plompers/shop": {
         "about": "Retro Valentine overlays. Look under \"f2u overlays\"."
@@ -310,12 +273,12 @@
         "rules": "Don't share the files again."
     },
     "https://opensourcehuman.booth.pm/items/3148830": {
-        "about": "Hands with tickets. Ask chat on a date.",
+        "about": "Hands holding out tickets, like asking for a date.",
         "cost": "Free",
         "rules": "Edits are fine and credit is optional. Not for commercial use, don't share the files again."
     },
     "https://opensourcehuman.booth.pm/items/3127489": {
-        "about": "A hand that feeds you. Say aah.",
+        "about": "A hand that feeds you.",
         "cost": "Free",
         "rules": "Edits are fine and credit is optional. Not for commercial use, don't share the files again."
     },
@@ -411,7 +374,7 @@
         "dead": true
     },
     "https://x.com/usanekomemory/status/1369989550500503554": {
-        "about": "Get summoned like an isekai protagonist.",
+        "about": "Magic circle, like you just got summoned.",
         "cost": "Free"
     },
     "https://x.com/maruu_snk/status/1790693667478569078": {
@@ -435,8 +398,7 @@
     "https://lualucky.itch.io/concert-overlay": {
         "about": "Crowd with light sticks that reacts to chat. Not updated anymore.",
         "runs": "Windows",
-        "note": "No longer supported. Some Twitch features, like subs, stopped working.",
-        "old": true
+        "note": "No longer supported. Some Twitch features, like subs, stopped working."
     },
     "https://twitter.com/eieruga/status/1664707222201421827": {
         "about": "17 moving pride flags. Hand optional.",
@@ -658,7 +620,7 @@
         "about": "Heart overlay and background."
     },
     "https://drive.google.com/drive/folders/1H3ec_oHjaEJ-HwD_vb2-lohi29zMtcD6": {
-        "about": "BLÅHAJ. You need one."
+        "about": "BLÅHAJ, the IKEA shark."
     },
     "https://drive.google.com/drive/folders/15QRN58-3MGLu27qLal3t1boHEQ5W_C9r": {
         "about": "Dragon plushies. Lots of them."
@@ -679,13 +641,13 @@
         "about": "Plastic pool to sit in."
     },
     "https://onedrive.live.com/redir?resid=8F12C3701B86566B!1184&authkey=!AMgHu55awGgT9lc&e=pUP0wH": {
-        "about": "Froggy chair. That's it."
+        "about": "Froggy chair."
     },
     "https://drive.google.com/drive/folders/1dqCgfYhRhStsWNTZi1Hmal9CLpWT53Ny": {
-        "about": "A toilet. Yes."
+        "about": "A toilet."
     },
     "https://gumroad.com/aquapunk?sort=page_layout": {
-        "about": "So many tables."
+        "about": "A lot of tables."
     },
     "https://twitter.com/SWakahisa/status/1664410989276823552": {
         "about": "Dragon plushies in pride colors."
@@ -709,7 +671,7 @@
         "about": "A trash can."
     },
     "https://drive.google.com/drive/folders/1-4Lvb0fs4VWdxmUKIs4W56bsnKi5Lkbb": {
-        "about": "Crystal ball on a pillow. Tell some fortunes."
+        "about": "Crystal ball on a pillow."
     },
     "https://sozaino.site/archives/28127": {
         "about": "Christmas tree and ornaments. A few colors."
@@ -721,6 +683,6 @@
         "about": "Checks, snow and stars. A few colors."
     },
     "https://drive.google.com/drive/folders/1jqBADprRAVABIxiy_lqmFUcr5G5lmnQT": {
-        "about": "Pretty backgrounds by Zenith."
+        "about": "Backgrounds by Zenith."
     }
 }
