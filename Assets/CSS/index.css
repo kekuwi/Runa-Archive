@@ -215,7 +215,7 @@ hr{opacity: 0;}
 .item-category-gradient{
     position: absolute;
     inset: 0;
-    background-image: linear-gradient(0deg, #000000bd, #ffffff00);
+    background-image: linear-gradient(0deg, #000000e6 15%, #000000a6 45%, #00000000 85%);
     z-index: 1;
 }
 .item-category p span{

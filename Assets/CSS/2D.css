@@ -356,7 +356,9 @@ h1, h2, .category-item, .card-text h3{font-family: "Mochiy Pop One", "Zen Maru G
 @media screen and (max-width: 800px){
     .main{
         display: block;
-        padding: 0 0 5rem 0;
+        box-sizing: border-box;
+        width: 100%;
+        padding: 0 4vw 5rem 4vw;
     }
     .sidebar{
         flex-direction: row;
