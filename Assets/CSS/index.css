@@ -232,6 +232,7 @@ hr{opacity: 0;}
     margin-top: 1rem;
     text-align: left;
 }
+.category h2, .more{color: var(--secondary-900);}
 .category h2{
     width: min(92vw, 90rem);
     font-size: 1.8rem;
@@ -327,7 +328,10 @@ h3 {
     flex-wrap: wrap;
     gap: 0 0.5rem;
 }
-.tagline h3{line-height: 1.5rem;}
+.tagline h3{
+    color: #ffffff;
+    line-height: 1.5rem;
+}
 .tagline .scroll-text{
     align-items: flex-start;
     width: 6.2rem;
@@ -465,22 +469,22 @@ h3 {
 }
 .scroll-text span{
     position: absolute;
-    top: -1.5;
+    top: 0;
     animation: scrollText 8s cubic-bezier(1.000, 0.000, 0.010, 0.995) infinite;
 }
 .scrolling-font{
-    background: linear-gradient(0deg, rgba(152,65,150,1) 0%, rgba(207,114,218,1) 35%, rgba(149,172,210,1) 100%);
+    background: linear-gradient(0deg, #ffd6e8, #ffe3a8);
     background-clip: text;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
 }
 
 @keyframes scrollText {
-    0%, 20% {top: 0;}
-    30%, 40% {top: -1.5rem;}
-    50%, 60% {top: -3rem;}
-    70%, 80% {top: -4.5rem;}
-    90%, 100% {top: -6rem;}
+    0%, 20% {transform: translateY(0);}
+    30%, 40% {transform: translateY(-1.5rem);}
+    50%, 60% {transform: translateY(-3rem);}
+    70%, 80% {transform: translateY(-4.5rem);}
+    90%, 100% {transform: translateY(-6rem);}
 }
 
 /*//////////////////////////////////////////////////////////////////////*/
