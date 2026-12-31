@@ -227,7 +227,7 @@ hr{opacity: 0;}
 }
 .item-2d{grid-row: span 2;}
 .item-3d{grid-column: span 2;}
-.item-3d img{object-position: center 20%;}
+.item-3d img{object-position: center 38%;}
 .more{
     width: min(92vw, 90rem);
     font-size: 1.1rem;
