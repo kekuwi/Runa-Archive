@@ -38,11 +38,7 @@
         <section class="hero flex flex-center">
             <div class="hero-container">
                 <h1>Runa's Archive</h1>
-                <form class="hero-search flex flex-row" action="./All" role="search">
-                    <input type="search" name="q" placeholder="Try &quot;overlay&quot;" aria-label="Search everything">
-                    <button type="submit">Search</button>
-                </form>
-                <div>
+                <div class="tagline">
                     <h3>Free to Use Vtuber</h3>
                     <div class="scroll-text">
                         <span id="scrolling-text">
@@ -55,12 +51,20 @@
                     </div>
                     <h3>All in One Place!</h3>
                 </div>
+                <form class="hero-search flex flex-row" action="./All" role="search">
+                    <input type="search" name="q" placeholder="Try &quot;overlay&quot;" aria-label="Search everything">
+                    <button type="submit">Search</button>
+                </form>
+                <a href="./Start" class="start">
+                    <span class="start-note">never done this before?<svg class="arrow" viewBox="0 0 70 60" aria-hidden="true"><path d="M8 5C4 26 16 44 56 47M42 35C47 40 52 44 58 47C51 49 46 53 42 57"/></svg></span>
+                    <span class="start-button">Start here<svg class="ring" viewBox="0 0 200 80" preserveAspectRatio="none" aria-hidden="true"><path d="M150 9C105 1 38 4 14 24C-6 42 12 66 62 74C112 81 172 74 189 52C204 30 170 10 112 6C82 4 56 8 40 14"/></svg></span>
+                    <span class="start-info">What you need and what to try first</span>
+                </a>
             </div>
         </section>
 
         <section class="category flex flex-center flex-column">
             <h2 id="category">What are you looking for?</h2>
-            <a href="./Start" class="start-banner"><strong>Never done this before?</strong> <span>Start here. It explains what you need and what to try first.</span></a>
             <div class="category-container flex flex-row">
                 <a href="./2D" class="item-category item-2d">
                     <div class="item-category-gradient"></div>

@@ -186,7 +186,7 @@
         "about": "Free and reliable webcam tracking for 3D characters, with see-through capture for OBS.",
         "cost": "Free",
         "runs": "Windows 8 or newer",
-        "note": "Export your model as VRM 0.0, not 1.0. It doesn't open Live2D models."
+        "note": "Light on weaker PCs. Its last new features came in 2023. Export your model as VRM 0.0, not 1.0."
     },
     "https://store.steampowered.com/app/1368950/VTuber_Maker/": {
         "about": "3D characters with just a webcam. Comes with avatars and effects to play with.",
@@ -231,8 +231,9 @@
     },
     "https://store.steampowered.com/app/2079120/Warudo/": {
         "about": "3D streaming studio with built-in face and hand tracking, props and Twitch or YouTube reactions.",
-        "cost": "Free",
-        "runs": "Windows"
+        "cost": "Free for personal use",
+        "runs": "Windows",
+        "note": "A good first 3D app. Opens VRM 0.0 and 1.0. Hand tracking needs a stronger PC."
     },
     "https://live3d.io/": {
         "about": "A bundle of apps built around VTuber Maker: 3D characters, effects and a virtual camera.",

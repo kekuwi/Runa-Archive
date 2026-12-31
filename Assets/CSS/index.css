@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Zen+Maru+Gothic:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Reenie+Beanie&family=Zen+Maru+Gothic:wght@500;700&display=swap');
 
 :root[data-theme="light"] {
     --text-50: #eae9fc;
@@ -215,7 +215,7 @@ hr{opacity: 0;}
 .item-category-gradient{
     position: absolute;
     inset: 0;
-    background-image: linear-gradient(0deg, #000000e6 15%, #000000a6 45%, #00000000 85%);
+    background-image: linear-gradient(0deg, #000000e6 0, #000000b3 4rem, #00000000 8rem);
     z-index: 1;
 }
 .item-category p span{
@@ -227,20 +227,7 @@ hr{opacity: 0;}
 }
 .item-2d{grid-row: span 2;}
 .item-3d{grid-column: span 2;}
-.start-banner{
-    width: min(92vw, 90rem);
-    box-sizing: border-box;
-    margin: 1rem 0 0 0;
-    padding: 0.9rem 1.5rem;
-    color: #ffffff;
-    font-size: 1.15rem;
-    line-height: 1.4;
-    text-align: left;
-    background-color: #4a1c31;
-    border-radius: 1rem;
-}
-.start-banner strong{font-weight: 700;}
-.start-banner:hover span{text-decoration: underline;}
+.item-3d img{object-position: center 20%;}
 .more{
     width: min(92vw, 90rem);
     font-size: 1.1rem;
@@ -294,23 +281,108 @@ h3 {
     padding: 1.8rem clamp(1.5rem, 4vw, 4rem);
     margin: 0 0 1rem 0;
     border-radius: 1.5rem;
-    gap: 1.2rem 2rem;
+    gap: 0.9rem 3rem;
     justify-content: space-between;
     align-items: center;
 }
 
 .hero-container h1{
-    grid-column: 1 / -1;
     font-size: clamp(1.9rem, 6vw, 4.2rem);
     margin: 0;
 }
-.hero-container .scroll-text{align-items: flex-start;}
+.tagline{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.5rem;
+}
+.tagline h3{line-height: 1.5rem;}
+.tagline .scroll-text{
+    align-items: flex-start;
+    width: 6.2rem;
+}
+
+/* the big "start here", circled by hand */
+.start{
+    grid-column: 2;
+    grid-row: 1 / span 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-self: center;
+    margin: 0;
+    color: #ffffff;
+    text-align: center;
+}
+.start-note{
+    position: relative;
+    font-family: "Reenie Beanie", cursive;
+    font-size: 2.5rem;
+    line-height: 1;
+    -webkit-text-stroke: 0.03rem currentColor;
+    color: #f8edf2;
+    transform: rotate(-4deg) translateX(-1.5rem);
+}
+.arrow{
+    position: absolute;
+    left: -1.6rem;
+    top: 1.5rem;
+    width: 3.6rem;
+    height: 3.1rem;
+    transition: transform 200ms;
+}
+.start-button{
+    position: relative;
+    margin: 1.1rem 0 0.8rem 0;
+    padding: 1.1rem 2.6rem;
+    font-family: "Mochiy Pop One", "Zen Maru Gothic", sans-serif;
+    font-size: 2rem;
+    line-height: 1.2;
+    white-space: nowrap;
+}
+.start-info{
+    font-size: 1.05rem;
+    font-weight: 500;
+}
+.ring{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+    transition: transform 200ms;
+}
+.ring path, .arrow path{
+    fill: none;
+    stroke: #ffc2dc;
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    vector-effect: non-scaling-stroke;
+}
+.arrow path{stroke-width: 3.5;}
+.start:hover .ring{transform: scale(1.06) rotate(-1.5deg);}
+.start:hover .arrow{transform: translate(0.3rem, 0.2rem);}
+.start:focus-visible{
+    outline: 0.2rem solid #f1dae5;
+    outline-offset: 0.5rem;
+    border-radius: 1rem;
+}
 @media screen and (max-width: 700px){
     .hero-container{
         grid-template-columns: minmax(0, 1fr);
         padding: 1.4rem 1.2rem;
     }
-    .hero-search{order: 1;}
+    .start{
+        grid-column: auto;
+        grid-row: auto;
+        margin-top: 0.6rem;
+    }
+    .start-note{
+        font-size: 2.1rem;
+        transform: rotate(-4deg);
+    }
+    .arrow{left: -1.2rem;}
+    .item-category-gradient{background-image: linear-gradient(0deg, #000000e6 0, #000000a6 3.5rem, #00000000 7rem);}
 }
 
 .hero-search{
