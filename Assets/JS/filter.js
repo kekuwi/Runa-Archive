@@ -94,7 +94,7 @@ document.getElementById("show-more").addEventListener("click", () => {
     let next = document.querySelectorAll(".card-container:not(.hide)").length;
     showEverything = true;
     updateList();
-    document.querySelectorAll(".card-container:not(.hide)")[next].focus({preventScroll: true});
+    document.querySelectorAll(".card-container:not(.hide)")[next].querySelector(".card-link").focus({preventScroll: true});
 });
 
 searchInput.addEventListener("input", () => {

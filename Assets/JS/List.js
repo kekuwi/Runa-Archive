@@ -5,24 +5,41 @@ async function loadList(uri) {
     return list.data;
 }
 
+// extra info per link (what it is, cost, rules). The page still works without it
+async function loadDetails() {
+    try {
+        let response = await fetch("Assets/details.json");
+        return response.ok ? await response.json() : {};
+    } catch {
+        return {};
+    }
+}
+
 // takes one or more lists
 function createList(...uris){
-    Promise.all(uris.map(loadList)).then(function(lists) {
+    Promise.all([loadDetails(), ...uris.map(loadList)]).then(function([details, ...lists]) {
         let data = lists.flat();
         for (let i of data) {
+            let more = details[i.Url] || {};
+
             //container
-            let container = document.createElement("a"); 
-                container.href = (i.Url);
-                container.target = ("_blank");
-                container.rel = ("noopener");
-                container.classList.add("card-container", "flex");
+            let container = document.createElement("div");
+                container.classList.add("card-container");
                 container.dataset.tag = (i.Tags);
-                container.dataset.search = [i.Title, i.Description, i.Creator, i.Tags].join(" ").toLowerCase();
-        
+                container.dataset.search = [i.Title, i.Description, i.Creator, i.Tags, more.about, more.runs].join(" ").toLowerCase();
+                container.classList.toggle("card-dead", Boolean(more.dead));
+
+            let link = document.createElement("a");
+                link.href = (i.Url);
+                link.target = ("_blank");
+                link.rel = ("noopener");
+                link.classList.add("card-link");
+                container.appendChild(link);
+
             //image container
             let imgContainer = document.createElement("div");
                 imgContainer.classList.add("image-container");
-                container.appendChild(imgContainer)
+                link.appendChild(imgContainer);
         
             //img image
             let image = document.createElement("img");
@@ -36,7 +53,7 @@ function createList(...uris){
             //text container
             let cardText = document.createElement("div");
                 cardText.classList.add("card-text");
-                container.appendChild(cardText);
+                link.appendChild(cardText);
         
             //Title
             let name = document.createElement("h3");
@@ -46,14 +63,18 @@ function createList(...uris){
             //Description
             let description = document.createElement("p");
                 description.classList.add("description");
-                description.innerText = i.Description;
+                description.innerText = more.about || (i.Description.startsWith("by ") ? i.Tags : i.Description);
                 cardText.appendChild(description);
 
-            //Creator and tag
+            //Creator, cost and what it runs on
             let info = document.createElement("p");
                 info.classList.add("card-info");
-                info.innerText = i.Creator && !i.Description.includes(i.Creator) ? "by " + i.Creator + ", " + i.Tags : i.Tags;
+                info.innerText = more.dead
+                    ? "Link looks dead"
+                    : [i.Creator && "by " + i.Creator.trim(), more.cost, more.runs].filter(Boolean).join(", ") || i.Tags;
                 cardText.appendChild(info);
+
+            addDetails(container, link, i, more);
 
             document.getElementById("list").appendChild(container);
         };

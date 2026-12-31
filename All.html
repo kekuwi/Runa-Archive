@@ -33,6 +33,7 @@
     <section>
         <div class="main">
             <nav class="sidebar" aria-label="Categories and filters">
+                <a href="./Start" class="category-item category-start">Start here</a>
                 <a href="./All" class="category-item" aria-current="page">All</a>
                 <a href="./2D" class="category-item">2D</a>
                 <a href="./3D" class="category-item">3D</a>
@@ -43,7 +44,10 @@
                 <div class="search">
                     <input type="search" id="search" class="search-input" placeholder="Search everything" aria-label="Search everything">
                 </div>
-                <p id="result-count" role="status"></p>
+                <div class="list-top">
+                    <p id="result-count" role="status"></p>
+                    <a href="./Start" class="start-link">New to this?</a>
+                </div>
                 <div class="list" id="list"></div>
                 <button type="button" class="clear-button hide" id="show-more"></button>
                 <div class="list-message hide" id="list-message">
@@ -61,6 +65,7 @@
     </footer>
     
     <script src="Assets/JS/filter.js"></script>
+    <script src="Assets/JS/details.js"></script>
     <script src="Assets/JS/List.js"></script>
     <script>createList('https://raw.githubusercontent.com/kekuwi/RA-Edit/main/2D.json', 'https://raw.githubusercontent.com/kekuwi/RA-Edit/main/3D.json', 'https://raw.githubusercontent.com/kekuwi/RA-Edit/main/Assets.json', 'https://raw.githubusercontent.com/kekuwi/RA-Edit/main/Background.json')</script>
 </body>

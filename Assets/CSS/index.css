@@ -227,6 +227,20 @@ hr{opacity: 0;}
 }
 .item-2d{grid-row: span 2;}
 .item-3d{grid-column: span 2;}
+.start-banner{
+    width: min(92vw, 90rem);
+    box-sizing: border-box;
+    margin: 1rem 0 0 0;
+    padding: 0.9rem 1.5rem;
+    color: #ffffff;
+    font-size: 1.15rem;
+    line-height: 1.4;
+    text-align: left;
+    background-color: #4a1c31;
+    border-radius: 1rem;
+}
+.start-banner strong{font-weight: 700;}
+.start-banner:hover span{text-decoration: underline;}
 .more{
     width: min(92vw, 90rem);
     font-size: 1.1rem;
