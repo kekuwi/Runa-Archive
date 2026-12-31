@@ -1,76 +1,150 @@
-let activeTag = null; // null shows every tag
+const pageNames = {
+    "All": {title: "All", search: "Search everything"},
+    "2D": {title: "2D", search: "Search 2D stuff"},
+    "3D": {title: "3D", search: "Search 3D stuff"},
+    "Assets": {title: "Assets", search: "Search assets"},
+    "Background": {title: "Background", search: "Search backgrounds"},
+};
 const firstCards = 24; // the rest waits behind "show more"
+
+let currentPage = null;
+let items = [];
+let activeTag = null; // null shows every tag
 let showEverything = false;
+
 let searchInput = document.getElementById("search");
-    searchInput.value = new URLSearchParams(location.search).get("q") || ""; // search carried from another page
-let tagMenu = document.getElementById("tags"); // the "Everything" page doesn't have one
+let listBox = document.getElementById("list");
+let tagMenu = document.getElementById("tags");
 let smallScreen = window.matchMedia("(max-width: 800px)");
 
-// sidebar list, one row per tag with how many items it has
-function createFilter(data) {
-    if (tagMenu) {
-        let count = new Map();
-        for (const i of data) {
-            count.set(i.Tags, (count.get(i.Tags) || 0) + 1);
-        };
+/* pages */
+function nameFromUrl(url) {
+    let name = decodeURIComponent(new URL(url, location.href).pathname.split("/").pop()).replace(/\.html$/, "");
+    return pageNames[name] ? name : null;
+};
 
-        for (const [tag, total] of [[null, data.length], ...count]) {
-            let button = document.createElement("button");
-                button.type = "button";
-                button.classList.add("tag-row");
-                button.tag = tag;
-            let name = document.createElement("span");
-                name.innerText = tag || "Show all";
-            let number = document.createElement("span");
-                number.classList.add("tag-count");
-                number.innerText = total;
-                button.append(name, number);
-                button.addEventListener("click", () => {
-                    if (smallScreen.matches) tagMenu.open = false;
-                    selectTag(tag);
-                    backToTop();
-                    fadeList();
-                });
-                document.getElementById("tag-list").appendChild(button);
-        };
-        tagMenu.open = !smallScreen.matches;
+function searchFromUrl() {
+    return new URLSearchParams(location.search).get("q") || "";
+};
+
+// shows a category without leaving the page
+async function openPage(name) {
+    currentPage = name;
+    activeTag = null;
+    showEverything = false;
+    document.title = "Runa's Archive - " + pageNames[name].title;
+    searchInput.placeholder = pageNames[name].search;
+    searchInput.setAttribute("aria-label", pageNames[name].search);
+    for (const i of document.getElementsByClassName("category-item")) {
+        if (nameFromUrl(i.href) === name) i.setAttribute("aria-current", "page");
+        else i.removeAttribute("aria-current");
     };
 
-    selectTag(null);
+    try {
+        let data = await getItems(name);
+        if (currentPage !== name) return; // switched again while loading
+        items = data;
+        createFilter();
+        updateList();
+        backToTop();
+    } catch (error) {
+        console.error("something went wrong with the JSON", error);
+        if (currentPage !== name) return;
+        items = [];
+        listBox.replaceChildren();
+        tagMenu.classList.add("hide");
+        document.getElementById("show-more").classList.add("hide");
+        document.getElementById("result-count").innerText = "";
+        showMessage("Couldn't load the list, sorry. Try refreshing the page.", false);
+    };
+};
+
+document.querySelector(".sidebar").addEventListener("click", (event) => {
+    let link = event.target.closest(".category-item");
+    let name = link && nameFromUrl(link.href);
+    if (!name || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (name === currentPage) return;
+    history.pushState(null, "", link.href);
+    openPage(name);
+});
+
+// back and forward buttons
+window.addEventListener("popstate", () => {
+    let name = nameFromUrl(location.href);
+    if (!name) return;
+    searchInput.value = searchFromUrl();
+    openPage(name);
+});
+
+/* filters */
+// one row per tag with how many items it has
+function createFilter() {
+    let count = new Map();
+    for (const i of items) {
+        count.set(i.Tags, (count.get(i.Tags) || 0) + 1);
+    };
+
+    let rows = [[null, items.length], ...count].map(([tag, total]) => {
+        let button = document.createElement("button");
+            button.type = "button";
+            button.classList.add("tag-row");
+            button.tag = tag;
+        let name = document.createElement("span");
+            name.innerText = tag || "Show all";
+        let number = document.createElement("span");
+            number.classList.add("tag-count");
+            number.innerText = total;
+            button.append(name, number);
+            button.addEventListener("click", () => {
+                if (smallScreen.matches) tagMenu.open = false;
+                selectTag(tag);
+                backToTop();
+            });
+        return button;
+    });
+    document.getElementById("tag-list").replaceChildren(...rows);
+    tagMenu.classList.toggle("hide", currentPage === "All"); // too many to be useful there
+    tagMenu.open = !smallScreen.matches;
+    markTag();
+};
+
+function markTag() {
+    for (const i of document.getElementsByClassName("tag-row")) {
+        i.setAttribute("aria-pressed", i.tag === activeTag);
+    };
+    document.getElementById("tags-title").innerText = activeTag ? "Filter: " + activeTag : "Filter";
 };
 
 function selectTag(tag) {
     activeTag = tag;
     showEverything = false;
-    for (const i of document.getElementsByClassName("tag-row")) {
-        i.setAttribute("aria-pressed", i.tag === tag);
-    };
-    if (tagMenu) document.getElementById("tags-title").innerText = tag ? "Filter: " + tag : "Filter";
+    markTag();
     updateList();
 };
 
-// show cards that match both the tag and every searched word
+// show items that match both the tag and every searched word
 function updateList() {
     let words = searchInput.value.toLowerCase().split(/\s+/).filter(Boolean);
-    let allCard = document.getElementsByClassName("card-container");
-    let shown = 0;
-
-    for (const i of allCard) {
-        let match = (activeTag === null || i.dataset.tag === activeTag)
-            && words.every((word) => i.dataset.search.includes(word));
-        if (match) shown++;
-        i.classList.toggle("hide", !match || (shown > firstCards && !showEverything));
-    };
+    let found = items.filter((i) => {
+        if (activeTag !== null && i.Tags !== activeTag) return false;
+        if (!words.length) return true;
+        let text = searchText(i);
+        return words.every((word) => text.includes(word));
+    });
+    let visible = showEverything ? found : found.slice(0, firstCards);
+    hideTip();
+    listBox.replaceChildren(...visible.map(getCard));
 
     let showMore = document.getElementById("show-more");
-        showMore.innerText = "Show " + (shown - firstCards) + " more";
-        showMore.classList.toggle("hide", showEverything || shown <= firstCards);
+        showMore.innerText = "Show " + (found.length - visible.length) + " more";
+        showMore.classList.toggle("hide", found.length === visible.length);
 
-    document.getElementById("result-count").innerText = shown === allCard.length
-        ? shown + " things in here"
-        : "Showing " + shown + " of " + allCard.length;
+    document.getElementById("result-count").innerText = found.length === items.length
+        ? items.length + " things in here"
+        : "Showing " + found.length + " of " + items.length;
     document.getElementById("list-message").classList.add("hide");
-    if (shown === 0) showMessage("Nothing matches that. Maybe try a shorter word?", true);
+    if (found.length === 0) showMessage("Nothing matches that. Maybe try a shorter word?", true);
 
     // keep the search when switching category
     for (const i of document.getElementsByClassName("category-item")) {
@@ -92,11 +166,10 @@ function backToTop() {
 };
 
 document.getElementById("show-more").addEventListener("click", () => {
-    let next = document.querySelectorAll(".card-container:not(.hide)").length;
+    let next = listBox.children.length;
     showEverything = true;
     updateList();
-    let cards = [...document.querySelectorAll(".card-container:not(.hide)")].slice(next);
-    cards[0].querySelector(".card-link").focus({preventScroll: true});
+    listBox.children[next].querySelector(".card-link").focus({preventScroll: true});
 });
 
 searchInput.addEventListener("input", () => {
@@ -105,18 +178,26 @@ searchInput.addEventListener("input", () => {
     backToTop();
 });
 
-if (tagMenu) {
-    // on phones, tapping outside or pressing escape closes the filter
-    tagMenu.addEventListener("click", (event) => {
-        if (event.target === tagMenu) tagMenu.open = false;
-    });
-    document.addEventListener("keydown", (event) => {
-        if (event.key === "Escape" && smallScreen.matches) tagMenu.open = false;
-    });
-    smallScreen.addEventListener("change", () => tagMenu.open = !smallScreen.matches);
-};
 document.getElementById("clear-filter").addEventListener("click", () => {
     searchInput.value = "";
     selectTag(null);
     searchInput.focus();
+});
+
+// on phones, tapping outside or pressing escape closes the filter
+tagMenu.addEventListener("click", (event) => {
+    if (event.target === tagMenu) tagMenu.open = false;
+});
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && smallScreen.matches) tagMenu.open = false;
+});
+smallScreen.addEventListener("change", () => tagMenu.open = !smallScreen.matches);
+
+/* start */
+searchInput.value = searchFromUrl();
+openPage(nameFromUrl(location.href) || "All");
+// get the other categories ready while nothing else is going on
+window.addEventListener("load", () => {
+    if (navigator.connection && navigator.connection.saveData) return;
+    setTimeout(() => Object.values(lists).forEach((uri) => getJson(uri).catch(() => {})), 300);
 });

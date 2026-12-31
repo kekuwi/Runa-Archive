@@ -8,10 +8,6 @@
     ::view-transition-old(root){animation: none;}
     ::view-transition-new(root){animation: fadeIn 0.12s ease-out both;}
 
-    @media screen and (min-width: 801px){
-        .category-item[aria-current="page"]::before{view-transition-name: marker;}
-    }
-
     #tip:not(.hide){animation: fadeIn 0.1s ease-out;}
     #info-window[open]{animation: fadeIn 0.12s ease-out;}
 }

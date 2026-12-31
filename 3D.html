@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Runa's Archive - 3D</title>
 
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Gaegu:wght@700&family=Zen+Maru+Gothic:wght@500;700&display=swap">
     <link rel="stylesheet" href="Assets/CSS/reset.css">
     <link rel="stylesheet" href="Assets/CSS/navbar-footer.css">
     <link rel="stylesheet" href="Assets/CSS/2D.css">
@@ -30,7 +32,7 @@
     <script src="Assets/JS/navbar.js"></script>
     <script src="Assets/JS/dark-mode.js"></script>
 
-    <script src="https://kit.fontawesome.com/d14c9cf822.js" crossorigin="anonymous"></script>
+    <script src="https://kit.fontawesome.com/d14c9cf822.js" crossorigin="anonymous" defer></script>
 
     <section>
         <div class="main">
@@ -39,12 +41,12 @@
                 <a href="./All" class="category-item">All</a>
                 <a href="./2D" class="category-item">2D</a>
                 <a href="./3D" class="category-item" aria-current="page">3D</a>
-                <details class="tags" id="tags" open>
+                <a href="./Assets" class="category-item">Assets</a>
+                <a href="./Background" class="category-item">Backgrounds</a>
+                <details class="tags hide" id="tags">
                     <summary id="tags-title">Filter</summary>
                     <div id="tag-list"></div>
                 </details>
-                <a href="./Assets" class="category-item">Assets</a>
-                <a href="./Background" class="category-item">Backgrounds</a>
             </nav>
             <div class="content">
                 <div class="search">
@@ -70,9 +72,8 @@
         </div>
     </footer>
     
-    <script src="Assets/JS/filter.js"></script>
     <script src="Assets/JS/details.js"></script>
     <script src="Assets/JS/List.js"></script>
-    <script>createList('https://raw.githubusercontent.com/kekuwi/RA-Edit/main/3D.json')</script>
+    <script src="Assets/JS/filter.js"></script>
 </body>
 </html>
