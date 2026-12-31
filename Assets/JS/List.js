@@ -19,6 +19,7 @@ async function loadDetails() {
 function createList(...uris){
     Promise.all([loadDetails(), ...uris.map(loadList)]).then(function([details, ...lists]) {
         let data = lists.flat();
+        let cards = document.createDocumentFragment();
         for (let i of data) {
             let more = details[i.Url] || {};
 
@@ -44,6 +45,7 @@ function createList(...uris){
             //img image
             let image = document.createElement("img");
                 image.setAttribute("loading", "lazy");
+                image.setAttribute("decoding", "async");
                 image.setAttribute("alt", "");
                 image.onerror = () => image.remove(); // dead link, leave the plain box
                 image.setAttribute("src", i.Image);
@@ -83,12 +85,12 @@ function createList(...uris){
 
             addDetails(container, link, i, more);
 
-            document.getElementById("list").appendChild(container);
+            cards.appendChild(container);
         };
+        document.getElementById("list").appendChild(cards);
 
         //Filter
         createFilter(data);
-        dropCards(document.querySelectorAll(".card-container:not(.hide)"));
 
     }).catch(function(error) {
         console.error('something went wrong with the JSON');

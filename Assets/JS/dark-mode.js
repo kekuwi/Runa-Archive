@@ -24,5 +24,5 @@ document.querySelector("html").setAttribute("data-theme", currentTheme);
 document.getElementById('theme-toggle').classList.add(currentTheme == 'dark' ? 'fa-sun' : 'fa-moon');
 
 // Add event listener to the toggle button
-document.getElementById('theme-toggle').closest('button').addEventListener('click', (event) => spreadTheme(event.currentTarget, toggleDarkMode));
+document.getElementById('theme-toggle').closest('button').addEventListener('click', toggleDarkMode);
 
