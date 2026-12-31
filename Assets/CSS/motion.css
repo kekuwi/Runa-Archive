@@ -1,0 +1,13 @@
+/* see Assets/JS/motion.js. keep this light, it has to run well on old pcs and phones */
+@keyframes fadeIn{from{opacity: 0;}}
+
+@media (prefers-reduced-motion: no-preference){
+    @view-transition{navigation: auto;}
+    ::view-transition{pointer-events: none;}
+    ::view-transition-group(*){animation-duration: 0.16s;}
+    ::view-transition-old(root){animation: none;}
+    ::view-transition-new(root){animation: fadeIn 0.12s ease-out both;}
+
+    #tip:not(.hide){animation: fadeIn 0.1s ease-out;}
+    #info-window[open]{animation: fadeIn 0.12s ease-out;}
+}

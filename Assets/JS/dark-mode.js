@@ -14,28 +14,15 @@ function toggleDarkMode() {
     }
 }
 
-// Check the saved theme on page load
-window.onload = function() {
-    const savedTheme = localStorage.getItem('theme');
-    if (savedTheme == null) {
-        const preferDarkMode = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        if (preferDarkMode === false) {
-            document.getElementById('theme-toggle').classList.add('fa-moon');
-            localStorage.setItem('theme', 'light');
-            document.querySelector("html").setAttribute("data-theme", "light");
-        } else { 
-            document.getElementById('theme-toggle').classList.add('fa-sun');
-            localStorage.setItem('theme', 'dark');};
-            document.querySelector("html").setAttribute("data-theme", "dark");
-    } if (savedTheme == 'dark') {
-        document.getElementById('theme-toggle').classList.add('fa-sun');
-        document.querySelector("html").setAttribute("data-theme", "dark");
-    } else {
-        document.getElementById('theme-toggle').classList.add('fa-moon');
-        document.querySelector("html").setAttribute("data-theme", "light");
-    } 
+// Use the saved theme, or the device setting on first visit
+let currentTheme = localStorage.getItem('theme');
+if (currentTheme == null) {
+    currentTheme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    localStorage.setItem('theme', currentTheme);
 }
+document.querySelector("html").setAttribute("data-theme", currentTheme);
+document.getElementById('theme-toggle').classList.add(currentTheme == 'dark' ? 'fa-sun' : 'fa-moon');
 
 // Add event listener to the toggle button
-document.getElementById('theme-toggle').addEventListener('click', toggleDarkMode);
+document.getElementById('theme-toggle').closest('button').addEventListener('click', toggleDarkMode);
 

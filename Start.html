@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Runa's Archive - Start here</title>
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Gaegu:wght@700&family=Zen+Maru+Gothic:wght@500;700&display=swap">
+    <link rel="stylesheet" href="Assets/CSS/reset.css">
+    <link rel="stylesheet" href="Assets/CSS/navbar-footer.css">
+    <link rel="stylesheet" href="Assets/CSS/2D.css">
+    <link rel="stylesheet" href="Assets/CSS/motion.css">
+    <script src="Assets/JS/motion.js" defer></script>
+
+    <script src="https://kit.fontawesome.com/d14c9cf822.js" crossorigin="anonymous" defer></script>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="Assets/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="Assets/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="Assets/favicon/favicon-16x16.png">
+    <link rel="manifest" href="Assets/favicon/site.webmanifest">
+    
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BLTHBY6S85"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-BLTHBY6S85');
+    </script>
+</head>
+<body>
+    <script src="Assets/JS/navbar.js"></script>
+    <script src="Assets/JS/dark-mode.js"></script>
+
+    <section>
+        <div class="main">
+            <nav class="sidebar" aria-label="Categories and filters">
+                <a href="./Start" class="category-item category-start" aria-current="page">Start here</a>
+                <a href="./All" class="category-item">All</a>
+                <a href="./2D" class="category-item">2D</a>
+                <a href="./3D" class="category-item">3D</a>
+                <a href="./Assets" class="category-item">Assets</a>
+                <a href="./Background" class="category-item">Backgrounds</a>
+            </nav>
+            <article class="guide">
+                <h1>Never done this before? Start here.</h1>
+                <p class="checked">Last checked: December 2026. Something changed? <a href="https://github.com/kekuwi/Runa-Archive/issues/new" target="_blank" rel="noopener">Tell us</a>.</p>
+                <p>A VTuber is someone who streams or records as a character instead of showing their face. You need three things: <strong>a character</strong>, <strong>an app that moves it</strong>, and <strong>OBS</strong> to put it on your stream.</p>
+                <p class="guide-try"><strong>Just curious?</strong> <a href="https://www.facecam.ai/pngtuber-maker" target="_blank" rel="noopener">Try a talking character in your browser</a>. It's free, there's nothing to install, and all you need is a mic.</p>
+
+                <h2>1. Pick your kind of character</h2>
+                <div class="paths">
+                    <section class="path path-main">
+                        <h3>PNGTuber</h3>
+                        <p class="path-tag">Easiest. Start with this one if you're not sure.</p>
+                        <p>Two pictures of your character: mouth closed and mouth open. The app swaps them when you talk.</p>
+                        <p><strong>You need:</strong> a mic. No camera, and an older PC is fine.</p>
+                        <ol>
+                            <li>Draw or get the two pictures, saved as PNG with no background.</li>
+                            <li>Put them in <a href="./2D?q=PNGTuber%2B">PNGTuber+</a> or <a href="./2D?q=veadotube">veadotube mini</a>. You can get both for nothing.</li>
+                            <li>Talk, and move the volume slider until it reacts well.</li>
+                        </ol>
+                        <a class="path-more" href="./2D?q=png">See all PNGTuber apps</a>
+                    </section>
+                    <section class="path">
+                        <h3>3D</h3>
+                        <p class="path-tag">Your own character for free.</p>
+                        <p>You build an anime character with sliders, and your webcam moves it.</p>
+                        <p><strong>You need:</strong> a webcam and a Windows PC.</p>
+                        <ol>
+                            <li>Make a character in <a href="./3D?q=vroid+studio">VRoid Studio</a>.</li>
+                            <li>Export it as VRM 0.0, which every app here can open.</li>
+                            <li>Load it in <a href="./3D?q=warudo">Warudo</a> and pick your webcam. On a weaker PC, use <a href="./3D?q=vseeface">VSeeFace</a>. It's older but light.</li>
+                        </ol>
+                        <a class="path-more" href="./3D">See all 3D apps</a>
+                    </section>
+                    <section class="path">
+                        <h3>Live2D</h3>
+                        <p class="path-tag">The look you know from big VTubers.</p>
+                        <p>A drawing that turns and moves like it's alive. A custom one often costs hundreds of dollars, so try a free model first.</p>
+                        <p><strong>You need:</strong> a webcam or a phone.</p>
+                        <ol>
+                            <li>Get <a href="./2D?q=vtube+studio">VTube Studio</a>. It's free with a small watermark.</li>
+                            <li>Play with the sample models, or get a free one from its Steam Workshop.</li>
+                            <li>Like it? Get your own made, or try the AI way below.</li>
+                        </ol>
+                        <a class="path-more" href="./2D">See all 2D apps</a>
+                    </section>
+                </div>
+
+                <section class="guide-ai">
+                    <h2>Have a drawing? AI can make it move now</h2>
+                    <p>This is new. Making a drawing move used to mean weeks of work or paying someone. Now a tool can do a first version for you.</p>
+                    <ul>
+                        <li><strong>Free:</strong> <a href="https://github.com/tsunehimatoi/psd2live" target="_blank" rel="noopener">PSD2Live</a> is open source. Give it a drawing with separate layers (hair, eyes, mouth) and it makes a model for VTube Studio.</li>
+                        <li><strong>Only have one flat picture?</strong> Some websites split it into layers for you, usually for a fee. Only pay if you've seen a preview you like.</li>
+                        <li><strong>Pick the right picture:</strong> facing forward, eyes open, mouth closed, nothing covering the face. Others often come out broken.</li>
+                    </ul>
+                    <p>It still looks rougher than a model made by hand, so don't start here. Only use art you made or have permission to use. Many VTuber fans and artists don't like AI art, so be open about it if you use it.</p>
+                </section>
+
+                <h2>2. Put it on your stream</h2>
+                <ol class="guide-steps">
+                    <li>Install <a href="https://obsproject.com/" target="_blank" rel="noopener">OBS Studio</a>. It's free, and it's what records or streams your screen.</li>
+                    <li>Add your character app as a source. On Windows, use Game Capture and tick Allow Transparency. If that doesn't work, give the app a green background and add a Chroma Key filter in OBS.</li>
+                    <li>Put a <a href="./Background">background</a> behind it, then an <a href="./Assets?q=overlay">overlay</a> or a <a href="./Assets?q=plush">plushie</a> if you want one.</li>
+                    <li>Record two minutes and watch it back before you go live. Check that people can hear you, that matters most.</li>
+                </ol>
+
+                <h2>3. Before you use someone's art</h2>
+                <p>Free to download doesn't always mean free to do anything. Hover a card, or press its <strong>i</strong> button, to see the rules. When there aren't any, check the creator's page. Crediting them is a safe habit, and never resell their files.</p>
+
+                <h2>You can skip this for now</h2>
+                <p>An expensive custom model, an iPhone, VR gear, body trackers and a full set of overlays. Lots of that is fun later. None of it is needed for a first stream.</p>
+
+                <h2>Words you'll run into</h2>
+                <dl class="words">
+                    <dt>Model</dt><dd>Your character, as a file an app can move.</dd>
+                    <dt>Rigging</dt><dd>Setting up a drawing so its parts can move.</dd>
+                    <dt>Tracking</dt><dd>Reading your face or body so the character copies you.</dd>
+                    <dt>VRM</dt><dd>The usual file type for 3D characters.</dd>
+                    <dt>Overlay</dt><dd>The frame and decorations around your stream.</dd>
+                    <dt>F2U / P2U</dt><dd>Free to use / pay to use.</dd>
+                </dl>
+            </article>
+        </div>
+    </section>
+
+    <footer class="flex">
+        <div class="flex flex-row" id="footer">
+            <script src="Assets/JS/footer.js"></script>
+        </div>
+    </footer>
+    
+</body>
+</html>
