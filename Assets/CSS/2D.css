@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Reenie+Beanie&family=Zen+Maru+Gothic:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Gaegu:wght@700&family=Zen+Maru+Gothic:wght@500;700&display=swap');
 
 :root[data-theme="light"] {
     --text-50: #eae9fc;
@@ -363,7 +363,8 @@ h1, h2, .category-item, .card-text h3{font-family: "Mochiy Pop One", "Zen Maru G
     gap: 0.3rem;
     padding: 0.8rem 0.9rem;
     color: var(--secondary-900);
-    overflow-wrap: anywhere;
+    min-width: 0;
+    overflow-wrap: break-word;
 }
 .card-text h3{
     padding-right: 1.8rem;
@@ -584,6 +585,124 @@ a:hover > .ring{transform: scale(1.05) rotate(-1.5deg);}
     .paths{grid-template-columns: minmax(0, 1fr);}
 }
 
+/*//////////////////////////////////////////////////////////////////////*/
+/*///////////////////////////// Handmade //////////////////////////////*/
+/*////////////////////////////////////////////////////////////////////*/
+/* loose on purpose: no boxes, crooked pictures, uneven indents */
+.list{
+    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    gap: 1.6rem 1.8rem;
+    align-items: start;
+    padding: 0.6rem 0.4rem 0.6rem 0.6rem;
+}
+.card-container{
+    min-height: 0;
+    background: none;
+    border-radius: 0;
+    overflow: visible;
+}
+.card-container:hover{
+    transform: none;
+    box-shadow: none;
+}
+.card-link{align-items: flex-start;}
+.image-container{
+    --tilt: -2.5deg;
+    width: 7rem;
+    height: 7rem;
+    box-sizing: border-box;
+    border: 0.35rem solid #ffffff;
+    border-radius: 0.3rem 0.8rem 0.4rem 0.6rem;
+    box-shadow: 0.15rem 0.3rem 0.7rem #00000050;
+    transform: rotate(var(--tilt));
+    transition: transform 200ms;
+}
+.card-image{border-radius: 0.15rem;}
+.card-text{padding: 0.1rem 0 0 1.1rem;}
+.card-text h3{
+    padding-right: 0;
+    overflow-wrap: break-word;
+}
+
+/* different numbers so the pattern doesn't line up with the columns */
+.card-container:nth-child(5n+2) .image-container{--tilt: 3deg; width: 6.2rem; height: 7.4rem;}
+.card-container:nth-child(5n+3) .image-container{--tilt: -1deg; width: 7.8rem; height: 6.4rem;}
+.card-container:nth-child(5n+4) .image-container{--tilt: 1.8deg;}
+.card-container:nth-child(5n) .image-container{--tilt: -4deg; width: 6.6rem; height: 6.6rem;}
+.card-container:nth-child(7n+2){margin-top: 0.9rem;}
+.card-container:nth-child(7n+4){margin-left: 0.7rem;}
+.card-container:nth-child(7n+5){margin-top: 0.5rem; margin-left: 0.3rem;}
+.card-container:nth-child(7n) .card-text{padding-top: 0.7rem;}
+.card-container:nth-child(4n+3) .card-text{padding-left: 1.5rem;}
+
+.card-container:hover .image-container{transform: rotate(0deg) scale(1.06);}
+.card-container:hover h3{
+    text-decoration: underline wavy var(--accent-500) 0.12rem;
+    text-underline-offset: 0.25rem;
+}
+.card-text .card-info{
+    display: block;
+    margin-top: 0.1rem;
+    opacity: 1;
+}
+.card-cost{
+    display: inline-block;
+    margin-right: 0.3rem;
+    color: var(--accent-700);
+    font-family: "Gaegu", cursive;
+    font-weight: 700;
+    font-size: 1.35rem;
+    line-height: 1.3rem;
+    transform: rotate(-3deg);
+}
+.info-button{
+    /* pinned on the corner of the photo */
+    top: -0.6rem;
+    left: -0.5rem;
+    right: auto;
+    border: 0.13rem solid var(--accent-500);
+    border-radius: 48% 55% 45% 58% / 55% 46% 58% 47%;
+}
+
+.search-input, .path, .guide-try, .guide-ai, .details{
+    border-radius: 1.6rem 0.7rem 1.9rem 0.6rem / 0.7rem 1.7rem 0.6rem 1.5rem;
+}
+.path{background-color: var(--primary-100);}
+.path:nth-child(1){transform: rotate(-0.6deg);}
+.path:nth-child(2){transform: rotate(0.7deg); margin-top: 1rem;}
+.path:nth-child(3){transform: rotate(-0.4deg); margin-top: 0.3rem;}
+
+/* marker stroke instead of a filled button */
+.category-item:hover{background: none;}
+.category-item[aria-current="page"]{
+    position: relative;
+    align-self: flex-start;
+    color: var(--text-900);
+    background: none;
+    z-index: 0;
+}
+.category-item[aria-current="page"]::before{
+    content: "";
+    position: absolute;
+    inset: 45% 0 12% 0.4rem;
+    background-color: var(--accent-300);
+    border-radius: 60% 20% 70% 30% / 40% 70% 30% 60%;
+    transform: rotate(-1.5deg);
+    z-index: -1;
+}
+.category-item:nth-of-type(3){margin-left: 0.5rem;}
+.category-item:nth-of-type(4){margin-left: 0.2rem;}
+.category-item:nth-of-type(6){margin-left: 0.6rem;}
+.tag-row{border-left: none;}
+.tag-row[aria-pressed="true"] span:first-child{
+    text-decoration: underline wavy var(--accent-500) 0.12rem;
+    text-underline-offset: 0.25rem;
+}
+
+@media (prefers-reduced-motion: reduce){
+    .image-container, .ring{transition: none;}
+}
+
 /* phones: categories and search stay on top, filters slide up from the bottom */
 @media screen and (max-width: 800px){
     .main{
@@ -624,9 +743,9 @@ a:hover > .ring{transform: scale(1.05) rotate(-1.5deg);}
         padding: 0.7rem 1.2rem;
     }
     .start-link span{
-        font-family: "Reenie Beanie", cursive;
-        font-size: 1.4rem;
-        font-weight: 400;
+        font-family: "Gaegu", cursive;
+    font-weight: 700;
+        font-size: 1.2rem;
         line-height: 1rem;
     }
     .guide h1{margin-top: 1rem;}
@@ -686,13 +805,20 @@ a:hover > .ring{transform: scale(1.05) rotate(-1.5deg);}
     }
     .list{
         grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
-        gap: 0.5rem;
+        gap: 1.1rem 1.2rem;
     }
-    .card-container{min-height: 5.2rem;}
-    .image-container{width: 5.2rem;}
+    .card-container .image-container,
+    .card-container:nth-child(n) .image-container{
+        width: 5.4rem;
+        height: 5.4rem;
+    }
+    .card-container:nth-child(n){margin-top: 0;}
+    .card-container:nth-child(3n) .image-container{margin-left: 0.5rem;}
+    .category-item:nth-of-type(n){margin-left: 0;}
+    .path:nth-child(n){transform: none; margin-top: 0;}
     .card-text{
-        gap: 0.15rem;
-        padding: 0.5rem 0.8rem;
+        gap: 0.1rem;
+        padding: 0 0 0 0.9rem;
     }
     .card-text h3{font-size: 1rem;}
     .card-text p{font-size: 0.95rem;}

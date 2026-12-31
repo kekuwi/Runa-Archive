@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Reenie+Beanie&family=Zen+Maru+Gothic:wght@500;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mochiy+Pop+One&family=Gaegu:wght@700&family=Zen+Maru+Gothic:wght@500;700&display=swap');
 
 :root[data-theme="light"] {
     --text-50: #eae9fc;
@@ -243,7 +243,7 @@ hr{opacity: 0;}
 @media screen and (max-width: 700px){
     .category-container{
         grid-template-columns: repeat(2, minmax(0, 1fr));
-        grid-template-rows: 7.5rem 8rem 6.5rem;
+        grid-template-rows: 7.5rem 10rem 6.5rem;
         gap: 0.7rem;
     }
     .item-2d{grid-row: auto; grid-column: span 2;}
@@ -256,6 +256,40 @@ hr{opacity: 0;}
         bottom: 1rem;
     }
     .item-category p span{font-size: 0.95rem;}
+}
+
+/* like photos dropped on a table: white edge, a bit crooked, not lined up */
+.category-container{gap: 1.4rem 1.6rem;}
+.item-category{
+    border: 0.5rem solid #ffffff;
+    border-radius: 0.4rem 1rem 0.5rem 0.8rem;
+    box-shadow: 0.2rem 0.4rem 1rem #00000060;
+    transition: transform 200ms;
+}
+.item-2d{transform: rotate(-1.4deg);}
+.item-3d{transform: rotate(0.8deg) translateX(0.3rem);}
+.item-assets{transform: rotate(-1.8deg) translateY(0.5rem);}
+.item-background{transform: rotate(1.3deg) translateY(-0.2rem);}
+.item-category[href]:hover{
+    transform: rotate(0deg) scale(1.03);
+    box-shadow: 0.3rem 0.7rem 1.6rem #00000080;
+    z-index: 3;
+}
+.item-category p span{
+    font-family: "Gaegu", cursive;
+    font-weight: 700;
+    font-size: 1.45rem;
+    line-height: 1.1;
+}
+.more{margin-top: 1.8rem;}
+.hero-container{border-radius: 1.8rem 1.1rem 2.2rem 0.9rem / 1.1rem 2rem 1rem 1.8rem;}
+@media screen and (max-width: 700px){
+    .category-container{gap: 1.1rem;}
+    .item-category{border-width: 0.35rem;}
+    .item-category p span{font-size: 1.2rem;}
+}
+@media (prefers-reduced-motion: reduce){
+    .item-category{transition: none;}
 }
 
 /*//////////////////////////////////////////////////////////////////////*/
@@ -315,10 +349,10 @@ h3 {
 }
 .start-note{
     position: relative;
-    font-family: "Reenie Beanie", cursive;
-    font-size: 2.5rem;
+    font-family: "Gaegu", cursive;
+    font-weight: 700;
+    font-size: 2.1rem;
     line-height: 1;
-    -webkit-text-stroke: 0.03rem currentColor;
     color: #f8edf2;
     transform: rotate(-4deg) translateX(-1.5rem);
 }
@@ -378,7 +412,7 @@ h3 {
         margin-top: 0.6rem;
     }
     .start-note{
-        font-size: 2.1rem;
+        font-size: 1.8rem;
         transform: rotate(-4deg);
     }
     .arrow{left: -1.2rem;}

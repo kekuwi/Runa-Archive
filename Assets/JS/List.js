@@ -71,7 +71,14 @@ function createList(...uris){
                 info.classList.add("card-info");
                 info.innerText = more.dead
                     ? "Link looks dead"
-                    : [i.Creator && "by " + i.Creator.trim(), more.cost, more.runs].filter(Boolean).join(", ") || i.Tags;
+                    : [i.Creator && "by " + i.Creator.trim(), more.runs].filter(Boolean).join(", ") || i.Tags;
+            // the price as a small handwritten note, details are in the popup
+            if (more.cost && !more.dead) {
+                let cost = document.createElement("span");
+                    cost.classList.add("card-cost");
+                    cost.innerText = more.cost.split(",")[0].toLowerCase();
+                    info.prepend(cost, " ");
+            };
                 cardText.appendChild(info);
 
             addDetails(container, link, i, more);
