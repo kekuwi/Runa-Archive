@@ -370,10 +370,7 @@ h1, h2, .category-item, .card-text h3{font-family: "Mochiy Pop One", "Zen Maru G
 .card-text p{
     font-size: 1rem;
     line-height: 1.35;
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    overflow: hidden;
+    overflow-wrap: anywhere;
 }
 #show-more{margin-top: 1.2rem;}
 .card-text .card-info{
@@ -585,7 +582,7 @@ a:hover > .ring{transform: scale(1.05) rotate(-1.5deg);}
 /*////////////////////////////////////////////////////////////////////*/
 /* loose on purpose: no boxes, crooked pictures, uneven indents */
 .list{
-    grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(22rem, 100%), 1fr));
     gap: 1.6rem 1.8rem;
     align-items: start;
     padding: 0.6rem 0.4rem 0.6rem 0.6rem;
