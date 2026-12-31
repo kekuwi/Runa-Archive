@@ -1,0 +1,82 @@
+/* see Assets/JS/motion.js */
+.fades body{animation: fadeIn 0.3s ease;}
+@keyframes fadeOut{to{opacity: 0;}}
+@keyframes fadeIn{from{opacity: 0;}}
+
+@media (prefers-reduced-motion: no-preference){
+    @view-transition{navigation: auto;}
+
+    /* parts that stay while the page around them changes */
+    .navbar{view-transition-name: navbar;}
+    .sidebar{view-transition-name: sidebar;}
+    .search, .hero-search{view-transition-name: search;}
+
+    ::view-transition{
+        background-color: var(--background-100);
+        pointer-events: none;
+    }
+    ::view-transition-group(*){
+        animation-duration: 0.45s;
+        animation-timing-function: cubic-bezier(0.3, 0, 0.1, 1);
+    }
+    ::view-transition-old(root){animation: fadeOut 0.16s ease both;}
+    ::view-transition-new(root){animation: fadeIn 0.35s 0.12s ease both;}
+    ::view-transition-old(sidebar), ::view-transition-new(sidebar),
+    ::view-transition-old(search), ::view-transition-new(search){height: 100%;}
+    ::view-transition-old(sidebar), ::view-transition-new(sidebar){height: auto;}
+
+    /* the clicked photo or button turning into its place on the next page */
+    ::view-transition-group(spot){z-index: 4;}
+    ::view-transition-old(spot), ::view-transition-new(spot){
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+    }
+    ::view-transition-old(spot){animation: fadeOut 0.3s 0.08s ease both;}
+    ::view-transition-new(spot){animation: fadeIn 0.3s 0.15s ease both;}
+
+    /* filters */
+    .sliding::view-transition-group(*){animation-duration: 0.38s;}
+    .sliding::view-transition-old(root), .sliding::view-transition-new(root){animation: none;}
+    .sliding::view-transition-old(root){display: none;}
+    /* cards that leave are gone before new ones show, so they never overlap */
+    .sliding::view-transition-old(*):only-child{animation: fadeOut 0.12s ease both;}
+    .sliding::view-transition-new(*):only-child{animation: fadeIn 0.24s 0.14s ease both;}
+    ::view-transition-group(search), ::view-transition-group(navbar){z-index: 3;}
+
+    /* light / dark: one picture of the whole page, so nothing keeps its own name */
+    .spreading .navbar, .spreading .sidebar, .spreading .search, .spreading .hero-search,
+    .spreading .category-item::before{view-transition-name: none !important;}
+    .spreading::view-transition-old(root), .spreading::view-transition-new(root){animation: none;}
+
+    @media screen and (min-width: 801px){
+        .category-item[aria-current="page"]::before{view-transition-name: marker;}
+        ::view-transition-group(marker){z-index: 1;}
+        ::view-transition-group(sidebar){z-index: 2;}
+        ::view-transition-old(marker), ::view-transition-new(marker){height: 100%;}
+    }
+
+    /* info popup */
+    #tip:not(.hide){animation: fadeIn 0.15s ease;}
+    #info-window{
+        opacity: 0;
+        translate: 0 1rem;
+        transition: opacity 0.2s, translate 0.25s cubic-bezier(0.3, 0, 0.1, 1), overlay 0.25s allow-discrete, display 0.25s allow-discrete;
+    }
+    #info-window[open]{
+        opacity: 1;
+        translate: 0 0;
+    }
+    @starting-style{
+        #info-window[open]{
+            opacity: 0;
+            translate: 0 1rem;
+        }
+    }
+    @media screen and (max-width: 800px){
+        #info-window{translate: 0 100%;}
+        @starting-style{
+            #info-window[open]{translate: 0 100%;}
+        }
+    }
+}

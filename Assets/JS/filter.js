@@ -26,9 +26,11 @@ function createFilter(data) {
                 number.innerText = total;
                 button.append(name, number);
                 button.addEventListener("click", () => {
-                    selectTag(tag);
-                    backToTop();
                     if (smallScreen.matches) tagMenu.open = false;
+                    slideCards(() => {
+                        selectTag(tag);
+                        backToTop();
+                    });
                 });
                 document.getElementById("tag-list").appendChild(button);
         };
@@ -94,7 +96,9 @@ document.getElementById("show-more").addEventListener("click", () => {
     let next = document.querySelectorAll(".card-container:not(.hide)").length;
     showEverything = true;
     updateList();
-    document.querySelectorAll(".card-container:not(.hide)")[next].querySelector(".card-link").focus({preventScroll: true});
+    let cards = [...document.querySelectorAll(".card-container:not(.hide)")].slice(next);
+    dropCards(cards);
+    cards[0].querySelector(".card-link").focus({preventScroll: true});
 });
 
 searchInput.addEventListener("input", () => {
@@ -114,7 +118,9 @@ if (tagMenu) {
     smallScreen.addEventListener("change", () => tagMenu.open = !smallScreen.matches);
 };
 document.getElementById("clear-filter").addEventListener("click", () => {
-    searchInput.value = "";
-    selectTag(null);
+    slideCards(() => {
+        searchInput.value = "";
+        selectTag(null);
+    });
     searchInput.focus();
 });

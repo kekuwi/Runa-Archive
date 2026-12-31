@@ -88,6 +88,7 @@ function createList(...uris){
 
         //Filter
         createFilter(data);
+        dropCards(document.querySelectorAll(".card-container:not(.hide)"));
 
     }).catch(function(error) {
         console.error('something went wrong with the JSON');

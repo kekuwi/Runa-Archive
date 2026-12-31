@@ -510,8 +510,3 @@ h1, h2{
     line-height: 1.2;
 }
 
-/* smooth fade between pages, browsers without it just load normally */
-@view-transition{navigation: auto;}
-@media (prefers-reduced-motion: reduce){
-    @view-transition{navigation: none;}
-}

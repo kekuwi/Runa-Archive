@@ -162,11 +162,6 @@ p{font-size: small;}
 
 h1, h2, .category-item, .card-text h3{font-family: "Mochiy Pop One", "Zen Maru Gothic", sans-serif;}
 
-/* smooth fade between pages, browsers without it just load normally */
-@view-transition{navigation: auto;}
-@media (prefers-reduced-motion: reduce){
-    @view-transition{navigation: none;}
-}
 
 .main{
     display: grid;
@@ -758,7 +753,6 @@ a:hover > .ring{transform: scale(1.05) rotate(-1.5deg);}
         border-radius: 1.2rem 1.2rem 0 0;
         padding-bottom: calc(1.2rem + env(safe-area-inset-bottom));
     }
-    #info-window[open]{animation: slideUp 200ms ease-out;}
 
     .tags{
         position: fixed;
@@ -828,5 +822,5 @@ a:hover > .ring{transform: scale(1.05) rotate(-1.5deg);}
     from{transform: translateY(100%);}
 }
 @media (prefers-reduced-motion: reduce){
-    #tag-list, #info-window[open]{animation: none;}
+    #tag-list{animation: none;}
 }
