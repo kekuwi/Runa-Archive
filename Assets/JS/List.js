@@ -23,10 +23,51 @@ function getJson(uri) {
 let details = {};
 const detailsReady = getJson("Assets/details.json").then((more) => details = more).catch(() => {});
 
+// one short line under the group names that need it
+const groupNotes = {
+    "Tracking": "moves your character when you move",
+    "PNG Tubing": "just pictures that react to your mic. easiest way in",
+    "Making": "get yourself a character",
+    "Hand/keyboard tracking": "shows your hands while you play",
+    "Throwing system": "chat bullies you",
+};
+
 async function getItems(name) {
-    let uris = name === "All" ? Object.values(lists) : [lists[name]];
-    let [, ...data] = await Promise.all([detailsReady, ...uris.map(getJson)]);
-    return data.flatMap((list) => list.data);
+    let names = name === "All" ? Object.keys(lists) : [name];
+    let [, ...data] = await Promise.all([detailsReady, ...names.map((i) => getJson(lists[i]))]);
+    return data.flatMap((list, index) => {
+        list.sorted = list.sorted || sortItems(list.data, names[index]);
+        return list.sorted;
+    });
+};
+
+// same tags together. Good first picks on top, outdated and dead ones at the bottom
+function sortItems(list, listName) {
+    let groups = new Map();
+    for (const i of list) {
+        if (!groups.has(i.Tags)) groups.set(i.Tags, []);
+        groups.get(i.Tags).push(i);
+    };
+    let place = (i) => {
+        let more = details[i.Url] || {};
+        return more.dead ? 2 : more.old ? 1 : more.pick ? -1 : 0;
+    };
+    return [...groups.values()]
+        .sort((a, b) => (a.length === 1) - (b.length === 1))
+        .flatMap((group) => group.sort((a, b) => place(a) - place(b)))
+        .map((i) => ({...i, Group: groups.get(i.Tags).length === 1 ? "Odds and ends" : i.Tags, List: listName}));
+};
+
+function buildHeading(text) {
+    let heading = document.createElement("h2");
+        heading.classList.add("group-name");
+        heading.innerText = text;
+    if (groupNotes[text]) {
+        let note = document.createElement("span");
+            note.innerText = groupNotes[text];
+            heading.append(" ", note);
+    };
+    return heading;
 };
 
 function searchText(i) {
@@ -92,7 +133,7 @@ function buildCard(i) {
         info.classList.add("card-info");
         info.innerText = more.dead
             ? "Link looks dead"
-            : [i.Creator && "by " + i.Creator.trim(), more.runs].filter(Boolean).join(", ") || i.Tags;
+            : [i.Creator && "by " + i.Creator.trim(), more.runs].filter(Boolean).join(", ");
     // the price as a small handwritten note, details are in the popup
     if (more.cost && !more.dead) {
         let cost = document.createElement("span");

@@ -44,6 +44,7 @@ async function openPage(name) {
         let data = await getItems(name);
         if (currentPage !== name) return; // switched again while loading
         items = data;
+        listBox.classList.toggle("list-pictures", name === "Assets" || name === "Background");
         createFilter();
         updateList();
         backToTop();
@@ -123,6 +124,18 @@ function selectTag(tag) {
     updateList();
 };
 
+// cards with the group name above each group. Not needed when you already picked one or searched
+function addHeadings(visible, grouped) {
+    if (!grouped) return visible.map(getCard);
+    let last = null;
+    return visible.flatMap((i) => {
+        let group = currentPage === "All" ? i.List : i.Group;
+        if (group === last) return [getCard(i)];
+        last = group;
+        return [buildHeading(group), getCard(i)];
+    });
+};
+
 // show items that match both the tag and every searched word
 function updateList() {
     let words = searchInput.value.toLowerCase().split(/\s+/).filter(Boolean);
@@ -134,7 +147,7 @@ function updateList() {
     });
     let visible = showEverything ? found : found.slice(0, firstCards);
     hideTip();
-    listBox.replaceChildren(...visible.map(getCard));
+    listBox.replaceChildren(...addHeadings(visible, activeTag === null && !words.length));
 
     let showMore = document.getElementById("show-more");
         showMore.innerText = "Show " + (found.length - visible.length) + " more";
@@ -166,10 +179,10 @@ function backToTop() {
 };
 
 document.getElementById("show-more").addEventListener("click", () => {
-    let next = listBox.children.length;
+    let next = listBox.querySelectorAll(".card-container").length;
     showEverything = true;
     updateList();
-    listBox.children[next].querySelector(".card-link").focus({preventScroll: true});
+    listBox.querySelectorAll(".card-link")[next].focus({preventScroll: true});
 });
 
 searchInput.addEventListener("input", () => {

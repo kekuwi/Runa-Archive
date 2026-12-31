@@ -1,576 +1,589 @@
 {
     "https://store.steampowered.com/app/1364390/Animaze_by_FaceRig/": {
-        "about": "Moves 2D and 3D avatars with your webcam. Has 60+ ready avatars, or bring your own 2D, VRM or GLB model.",
+        "about": "Webcam tracking for 2D and 3D. 60+ avatars included.",
         "cost": "Free to start, paid extras",
         "runs": "Windows"
     },
     "https://store.steampowered.com/app/420680/FaceRig_Live2D_Module/": {
-        "about": "Add-on that lets the old FaceRig app use flat Live2D characters.",
+        "about": "Live2D add-on for the old FaceRig. Get Animaze instead.",
         "runs": "Windows",
-        "note": "Steam showed no price when checked, so it may not be sold anymore. Animaze is the newer app."
+        "note": "Steam showed no price when checked, so it may not be sold anymore. Animaze is the newer app.",
+        "old": true
     },
     "https://store.steampowered.com/app/1218010/HGFaceDD/": {
-        "about": "Reads your face from a webcam and copies it onto your character.",
+        "about": "Webcam moves your character's face. May not be sold anymore.",
         "runs": "Windows",
-        "note": "Steam showed no price when checked, so it may not be sold anymore."
+        "note": "Steam showed no price when checked, so it may not be sold anymore.",
+        "old": true
     },
     "https://note.com/clocknote/n/n0635fc72420e": {
-        "about": "Moves Live2D characters with face tracking, made by one designer. This link is the 2020 announcement post, in Japanese.",
-        "runs": "Windows, Mac"
+        "about": "Face tracking for Live2D. Old, from 2020.",
+        "runs": "Windows, Mac",
+        "old": true
     },
     "https://store.steampowered.com/app/1279610/PrprLive/": {
-        "about": "Live2D face tracking that goes easy on your CPU, with quick expression switching.",
+        "about": "Live2D face tracking that's easy on your CPU.",
         "cost": "Free",
         "runs": "Windows"
     },
     "https://www.puppemoji.com/": {
-        "about": "Phone app that turns you into a character and can go live straight to YouTube.",
+        "about": "Stream as a character straight from your iPhone.",
         "cost": "Free",
         "runs": "iPhone X or newer",
         "note": "The site is in Japanese."
     },
     "https://store.steampowered.com/app/1801480/VTmini/": {
-        "about": "Small virtual streaming setup aimed at small teams and cheap hardware.",
+        "about": "Tiny streaming setup for weak PCs.",
         "cost": "Free",
         "runs": "Windows"
     },
     "https://denchisoft.com/": {
-        "about": "The usual pick for Live2D characters. Works with a webcam or your phone and comes with a few sample models.",
+        "about": "The one most people use for Live2D. Webcam or phone.",
         "cost": "Free, paying removes the watermark",
         "runs": "Windows, Mac, iPhone, Android",
-        "note": "Live2D models only. It can't open VRoid or VRM characters."
+        "note": "Live2D models only. It can't open VRoid or VRM characters.",
+        "pick": true
     },
     "https://store.steampowered.com/app/1207050/VUPVTuber_Maker_Animation_MMDLive2D__facial_capture/": {
-        "about": "Face and motion capture for both Live2D and 3D characters, plus shared streams with friends.",
+        "about": "Face and body tracking. Live2D and 3D. Collabs too.",
         "cost": "Free",
         "runs": "Windows"
     },
     "https://www.live2d.com/en/download/cubism/": {
-        "about": "The program artists use to turn a layered drawing into a moving Live2D character. Takes time to learn.",
+        "about": "Where Live2D models get rigged. Hard to learn.",
         "cost": "42-day trial of PRO",
         "note": "You don't need this if you're using a model someone else made."
     },
     "https://kyuppin.itch.io/vtuber-kit": {
-        "about": "Build a character from parts and start right away. Face tracking and mic input are already built in.",
+        "about": "Build a model from parts, go live. Tracking's built in.",
         "runs": "Windows, Mac, Linux",
-        "note": "Good if you want your own look without paying for a custom model."
+        "note": "Good if you want your own look without paying for a custom model.",
+        "pick": true
     },
     "https://inochi2d.com/": {
-        "about": "Open source take on Live2D: rig a layered drawing, then perform with it.",
+        "about": "Free, open source Live2D alternative. Rig and perform.",
         "cost": "Free"
     },
     "https://hanazuma29ri.booth.pm/items/1830196": {
-        "about": "Arms that follow your mouse and gamepad while you play. Runs as its own app next to your model.",
+        "about": "Your model's arms follow your mouse and gamepad.",
         "cost": "Free, 200 yen edition available",
         "runs": "Windows"
     },
     "https://sadwhale-studios.itch.io/spud-controller": {
-        "about": "Animated hands that press buttons when you do. You can swap in your own art.",
+        "about": "Hands on a controller. They press what you press.",
         "cost": "Pay what you want",
         "runs": "Windows",
         "note": "Tested with Xbox One and PS4 controllers. No support promised."
     },
     "https://sadwhale-studios.itch.io/spud-tablet": {
-        "about": "Animated hand that follows your pen, mouse or cursor. Handy for drawing streams.",
+        "about": "A hand that follows your pen. Good for art streams.",
         "cost": "Pay what you want",
         "runs": "Windows",
         "note": "No support promised."
     },
     "https://remasuri3.itch.io/tits": {
-        "about": "Lets chat throw things at your face. Works with VTube Studio, VSeeFace and plain facecams, using 2D or 3D objects.",
+        "about": "Chat throws stuff at your face.",
         "cost": "$19.99, often on sale",
         "runs": "Windows, Mac, Linux"
     },
     "https://typeou.itch.io/karasubonk": {
-        "about": "Lets Twitch chat throw pictures at you through channel points, commands, subs or bits.",
+        "about": "Same idea, cheaper. Twitch chat throws pictures at you.",
         "cost": "Pay what you want",
         "runs": "Windows",
         "note": "Made for VTube Studio."
     },
     "https://ar14.itch.io/mannequin": {
-        "about": "Character generator for 2D portraits. Exports PNG and SVG, with many outfits and faces in one file.",
+        "about": "Mix parts, get a 2D character. PNG or SVG.",
         "cost": "$29.99, often on sale",
         "runs": "Windows, Mac, Linux"
     },
     "https://ar14.itch.io/puppetstring": {
-        "about": "Moves Inochi2D characters with your webcam and mic. Also has text to speech, a chatbot and heart rate tracking.",
+        "about": "Face tracking for Inochi2D models. Webcam and mic.",
         "runs": "Windows, Mac, Linux",
         "note": "Uses AI for tracking and speech, all running on your own PC."
     },
     "https://veado.tube/": {
-        "about": "Swap between pictures when you talk, then grow into full 2D avatars with effects and moving parts.",
+        "about": "Picture swaps when you talk. Start with the free mini one.",
         "cost": "Sold on itch.io and Steam",
         "runs": "Windows, Mac, Linux",
-        "note": "The smaller version, veadotube mini, is free to download on itch.io. It's enough for a first avatar."
+        "note": "The smaller version, veadotube mini, is free to download on itch.io. It's enough for a first avatar.",
+        "pick": true
     },
     "https://kaiakairos.itch.io/pngtuber-plus/": {
-        "about": "Layer PNGs into a character that bounces, blinks and wobbles when you talk. No camera needed.",
+        "about": "Stack PNGs, it bounces and blinks when you talk.",
         "cost": "Pay what you want",
         "runs": "Windows, Mac, Linux",
-        "note": "Easy first app if you can draw or edit pictures."
+        "note": "Easy first app if you can draw or edit pictures.",
+        "pick": true
     },
     "https://risunz.itch.io/gazo-tuber": {
-        "about": "Lights up and bounces your picture when you talk, like Discord does. Shakes when you scream.",
+        "about": "Lights up when you talk, like Discord. Scream and it shakes.",
         "cost": "Pay what you want",
         "runs": "Windows, Mac, Linux"
     },
     "https://winds-of-spring-gamedev.itch.io/pngeo": {
-        "about": "Open source PNGTuber app with its own avatar maker, expressions and hotkeys.",
+        "about": "Open source PNGTuber app. Avatar maker and hotkeys included.",
         "cost": "Free",
         "runs": "Windows, Linux"
     },
     "https://landie.land/shop/sammi-extensions/landitube/": {
-        "about": "PNGTuber setup that runs inside SAMMI, a streaming automation tool.",
+        "about": "PNGTuber setup inside SAMMI. Beta, breaks on OBS 31.",
         "cost": "Free",
         "note": "Still a beta. The maker says OBS 31 has problems with it."
     },
     "https://rahisaurus.itch.io/rahituber": {
-        "about": "Light PNGTuber app. Start with 2 pictures, then add layers that move on their own.",
+        "about": "Light PNGTuber app. 2 pictures and you're set.",
         "cost": "Pay what you want",
         "runs": "Windows, Linux"
     },
     "https://github.com/jellydreams/VTS-Fullbody-Tracking": {
-        "about": "Plugin that tracks your arms, torso and legs with one camera for Live2D models.",
+        "about": "Arms and legs tracking for Live2D. One camera.",
         "cost": "Free",
         "note": "Needs VTube Studio or Nizima LIVE."
     },
     "https://www.facecam.ai/pngtuber-maker": {
-        "about": "Make a talking picture avatar right in the browser. Has starter characters to try.",
+        "about": "Make a PNGTuber in your browser. Nothing to install.",
         "cost": "Free, no sign up",
         "runs": "Any browser",
         "note": "The quickest way to see what this feels like."
     },
     "https://store.steampowered.com/app/871170/3tene/": {
-        "about": "Moves a VRM character with a webcam and syncs the mouth to your mic.",
+        "about": "Webcam moves your VRM. Mouth follows your mic.",
         "cost": "Free version",
         "runs": "Windows, Mac"
     },
     "https://store.steampowered.com/app/274920/": {
-        "about": "The original webcam avatar app, from 2015.",
+        "about": "The old one, from 2015. Get Animaze instead.",
         "runs": "Windows",
-        "note": "Steam talks about it in the past tense. Animaze is the newer app."
+        "note": "Steam talks about it in the past tense. Animaze is the newer app.",
+        "old": true
     },
     "https://facevtuber.com/": {
-        "about": "Turns you into a 3D character in the browser. Takes your own VRM, MMD or FBX models and can record.",
+        "about": "3D tracking in your browser. Bring your own model.",
         "cost": "Free",
         "runs": "Any browser",
         "note": "The site is in Japanese."
     },
     "https://guribo.itch.io/suva": {
-        "about": "Brings VRChat style avatars to your stream using VR trackers or eye tracking.",
+        "about": "Use your VRChat avatar on stream. Needs VR gear.",
         "cost": "Pay what you want",
         "runs": "Windows",
         "note": "Needs SteamVR gear or a Tobii eye tracker, and a bit of Unity."
     },
     "https://store.steampowered.com/app/856620/V__VKatsu/": {
-        "about": "Anime character maker with lots of preset parts and expressions.",
+        "about": "Anime character maker. Lots of parts.",
         "cost": "Free",
         "runs": "Windows"
     },
     "https://store.steampowered.com/app/947890/VirtualCast/": {
-        "about": "VR hangout where you stream or meet people as your character.",
+        "about": "Stream or hang out in VR as your character.",
         "cost": "Free",
         "runs": "Windows"
     },
     "https://sh-akira.booth.pm/items/999760": {
-        "about": "Virtual Motion Capture. Moves your VRM character with VR gear. The source code is public too.",
+        "about": "Got a VR headset? This moves your VRM with it.",
         "cost": "Free, 500 yen to support",
         "runs": "Windows",
         "note": "Newest features go to paying supporters first."
     },
     "https://vovola.wixsite.com/website": {
-        "about": "Moves a VRM character with just a webcam. Add a Leap Motion for hands.",
-        "note": "The site is in Japanese and its last listed updates are from 2021."
+        "about": "Webcam moves your VRM. Not updated since 2021.",
+        "note": "The site is in Japanese and its last listed updates are from 2021.",
+        "old": true
     },
     "https://www.vseeface.icu/": {
-        "about": "Free and reliable webcam tracking for 3D characters, with see-through capture for OBS.",
+        "about": "Free, light, just works. The safe pick for 3D on a weak PC.",
         "cost": "Free",
         "runs": "Windows 8 or newer",
-        "note": "Light on weaker PCs. Its last new features came in 2023. Export your model as VRM 0.0, not 1.0."
+        "note": "Light on weaker PCs. Its last new features came in 2023. Export your model as VRM 0.0, not 1.0.",
+        "pick": true
     },
     "https://store.steampowered.com/app/1368950/VTuber_Maker/": {
-        "about": "3D characters with just a webcam. Comes with avatars and effects to play with.",
+        "about": "3D character from a webcam. Avatars included.",
         "cost": "Free",
         "runs": "Windows"
     },
     "https://store.steampowered.com/app/870820/Wakaru_ver_beta/": {
-        "about": "Simple 3D tracking with a webcam or your phone camera.",
+        "about": "Simple 3D tracking. Webcam or phone.",
         "cost": "Free",
         "runs": "Windows"
     },
     "https://booth.pm/ja/items/1779185": {
-        "about": "Reads your face with an iPhone and sends it to your PC for a VRM character.",
+        "about": "iPhone reads your face, sends it to your PC.",
         "cost": "Free, 500 yen to support",
         "runs": "iPhone + PC"
     },
     "https://vroid.com/en/studio": {
-        "about": "Make your own anime character with sliders and presets, no 3D skills needed. Exports VRM.",
+        "about": "Make your own 3D character. Sliders, no 3D skills needed.",
         "cost": "Free",
         "runs": "Windows, Mac",
-        "note": "Start here if you want a 3D character."
+        "note": "Start here if you want a 3D character.",
+        "pick": true
     },
     "https://booth.pm/ja/items/1025226": {
-        "about": "Unity tool that converts VRM characters to VRChat avatars and back.",
+        "about": "Turns a VRM into a VRChat avatar. And back.",
         "cost": "Free, 1,000 yen to support",
         "runs": "Unity"
     },
     "https://booth.pm/ja/items/2667352": {
-        "about": "Layers VRoid clothes, like trousers under a skirt.",
+        "about": "Layer VRoid clothes, like trousers under a skirt.",
         "cost": "Free",
         "runs": "Windows, Mac"
     },
     "https://suvidriel.itch.io/vnyan": {
-        "about": "3D tracking with a node editor for chat reactions, props and animations. Takes webcams, iPhones and VR trackers.",
+        "about": "3D tracking plus chat reactions you build yourself.",
         "cost": "Pay what you want",
         "runs": "Windows"
     },
     "https://store.steampowered.com/app/1920720/mtion_studio/": {
-        "about": "Build and share 3D worlds to stream from.",
+        "about": "Build a 3D world, stream from it.",
         "runs": "Windows",
         "note": "It's called mtion worlds now."
     },
     "https://store.steampowered.com/app/2079120/Warudo/": {
-        "about": "3D streaming studio with built-in face and hand tracking, props and Twitch or YouTube reactions.",
+        "about": "3D studio. Tracking, props, chat reactions. Good first pick.",
         "cost": "Free for personal use",
         "runs": "Windows",
-        "note": "A good first 3D app. Opens VRM 0.0 and 1.0. Hand tracking needs a stronger PC."
+        "note": "A good first 3D app. Opens VRM 0.0 and 1.0. Hand tracking needs a stronger PC.",
+        "pick": true
     },
     "https://live3d.io/": {
-        "about": "A bundle of apps built around VTuber Maker: 3D characters, effects and a virtual camera.",
+        "about": "A pack of VTuber apps. 3D character, effects, virtual camera.",
         "cost": "Free download",
         "runs": "Windows"
     },
     "https://malaybaku.github.io/VMagicMirror/en/": {
-        "about": "Your 3D character types and moves the mouse as you do, even without a camera. Webcam tracking is there too.",
+        "about": "Your model types when you type. No camera needed.",
         "cost": "Free, paid edition optional",
         "runs": "Windows"
     },
     "https://github.com/ExpiredPopsicle/SnekStudio": {
-        "about": "Open source webcam tracking for VRM characters.",
+        "about": "Open source VRM tracking. Still alpha, expect bugs.",
         "cost": "Free",
         "runs": "Windows, Linux",
         "note": "Still an alpha, so expect rough edges."
     },
     "https://docs.slimevr.dev/": {
-        "about": "Open source full body tracking that sends your movement to apps like VSeeFace.",
+        "about": "Full body tracking. You have to buy the trackers.",
         "cost": "Free app, trackers cost money",
         "note": "Needs at least 5 trackers. Skip this when you're starting out."
     },
     "https://vrm-addon-for-blender.info/en-us/": {
-        "about": "Open, edit and export VRM characters in Blender.",
+        "about": "Edit VRM models in Blender.",
         "cost": "Free",
         "runs": "Blender 2.93 or newer"
     },
     "https://ko-fi.com/plompers/shop": {
-        "about": "Opens Plompy's whole shop. Look under \"f2u overlays\" for the free ones."
+        "about": "Retro Valentine overlays. Look under \"f2u overlays\"."
     },
     "https://x.com/slytherain_/status/1889192644624121897": {
-        "about": "Heart overlay in 6 colors, as PNGs. The download link is in the replies.",
+        "about": "Heart overlay for chatting. 6 colors.",
         "cost": "Free",
         "rules": "Free to use. Reposts appreciated."
     },
     "https://ko-fi.com/s/644aa3f2a4": {
-        "about": "A hand holding a score paddle, for Live2D setups.",
+        "about": "Score paddle for Live2D. Link's gone.",
         "note": "The link goes to Ko-fi's front page now, so the item may be gone.",
         "dead": true
     },
     "https://www.catboymech.com/instruments": {
-        "about": "From CatBoyMech's site, which isn't online anymore.",
+        "about": "A guitar. Site's gone.",
         "note": "The site was down when checked.",
         "dead": true
     },
     "https://ko-fi.com/s/b804edefff": {
-        "about": "6 PNG hamster plushies.",
+        "about": "6 round hamster plushies.",
         "cost": "Pay what you want"
     },
     "https://argamawitch.booth.pm/items/2642588": {
-        "about": "Vines, birds, fences and lace to hang around your scene.",
+        "about": "Vines, birds, fences and lace for your walls.",
         "cost": "Free",
         "rules": "Edits and streaming are fine. Keep the ArgamaWitch credit, don't resell or hand out the files."
     },
     "https://ko-fi.com/s/08c466b2f5": {
-        "about": "11 fishing rod PNGs, one per color.",
+        "about": "Fishing rod. 11 colors.",
         "cost": "Pay what you want"
     },
     "https://rrrrainy.booth.pm/items/3162279": {
-        "about": "A heart plush and hand to hug on screen.",
+        "about": "Heart plush and a hand to hug.",
         "cost": "Free",
         "rules": "Don't share the files again."
     },
     "https://opensourcehuman.booth.pm/items/3148830": {
-        "about": "Hands holding out tickets, so it looks like you're asking viewers on a date.",
+        "about": "Hands with tickets. Ask chat on a date.",
         "cost": "Free",
         "rules": "Edits are fine and credit is optional. Not for commercial use, don't share the files again."
     },
     "https://opensourcehuman.booth.pm/items/3127489": {
-        "about": "A hand feeding you, for \"say aah\" scenes.",
+        "about": "A hand that feeds you. Say aah.",
         "cost": "Free",
         "rules": "Edits are fine and credit is optional. Not for commercial use, don't share the files again."
     },
     "https://ko-fi.com/s/1ee1d57b7b": {
-        "about": "Live2D sweater and cape your model can wear in VTube Studio. Color, physics and arms can be changed.",
+        "about": "Sweater and cape your Live2D model can wear.",
         "cost": "Pay what you want",
         "runs": "VTube Studio"
     },
     "https://ko-fi.com/s/493e821636": {
-        "about": "Pink heart overlay, animated (MP4) and still (PNG).",
+        "about": "Pink heart overlay. Moving or still.",
         "cost": "Pay what you want",
         "rules": "Credit @keiravt_. Don't sell or share the files."
     },
     "https://ko-fi.com/meifei/shop": {
-        "about": "Opens MeiFei's whole shop, with layouts, overlays and other stream art."
+        "about": "MeiFei's whole shop. Overlays and backgrounds."
     },
     "https://happy48flowerday.booth.pm/items/4515827": {
-        "about": "Bunny, cat and bear chocolates on sticks, plus a hand to hold them.",
+        "about": "Bunny, cat and bear chocolates, with a hand.",
         "cost": "Free",
         "rules": "Commercial use and edits are fine. Don't resell, share again or claim it as yours."
     },
     "https://kannaoo.booth.pm/items/4516935": {
-        "about": "Hands holding chocolates, in two hand styles, as see-through PNGs.",
+        "about": "Hands holding chocolates. 2 styles.",
         "cost": "Free, full set 200 yen",
         "rules": "Free version: no commercial use, no recoloring, no sharing again."
     },
     "https://ko-fi.com/s/c7fbb0b747": {
-        "about": "3D Valentine objects (FBX) for chat to throw at you.",
+        "about": "Valentine stuff for chat to throw at you.",
         "cost": "Pay what you want",
         "runs": "Works with T.I.T.S",
         "rules": "Credit DariRuu Pom, don't resell."
     },
     "https://ko-fi.com/s/e341b470ab": {
-        "about": "Heart ribbons, wings, bows and clips as PNGs for your model's hair.",
+        "about": "Ribbons, bows and clips for your model's hair.",
         "cost": "Pay what you want"
     },
     "https://ko-fi.com/s/8b6a802391": {
-        "about": "Full stream kit: 10 overlays, 3 scenes, 10 alerts, 26 panels, banners and a transition.",
+        "about": "The full kit. Overlays, scenes, alerts, panels.",
         "cost": "Pay what you want",
         "rules": "Credit @voiddebris."
     },
     "https://ko-fi.com/s/e76696d2ad": {
-        "about": "A just chatting screen and a game overlay.",
+        "about": "Chatting screen and game overlay.",
         "cost": "Pay what you want",
         "rules": "Recolors are fine. Credit @rumiya_graphics."
     },
     "https://ko-fi.com/s/4b4980abd8": {
-        "about": "Game and chatting overlays with neon cats, 1920 x 1080 PNGs.",
+        "about": "Neon cat overlays for games and chatting.",
         "cost": "Pay what you want",
         "rules": "Credit @NutnutYe."
     },
     "https://twitter.com/GenSheeb/status/1366431143248199684": {
-        "about": "11 pride blankets and 7 enamel pins.",
+        "about": "11 pride blankets, 7 pins.",
         "cost": "Free"
     },
     "https://ko-fi.com/s/ce74f8702a": {
-        "about": "7 cat chat boxes, 888 x 1440 px.",
+        "about": "Cat chat boxes. 7 of them.",
         "cost": "Pay what you want",
         "rules": "Credit NinaKittyBR. Don't share again or claim it as yours."
     },
     "https://twitter.com/suisei_roro/status/1419226924849586177": {
-        "about": "Summer wind chime. The third picture in the post shows how it looks in use.",
+        "about": "Summer wind chime.",
         "cost": "Free"
     },
     "https://argamawitch.booth.pm/items/2642516": {
-        "about": "Empty windows in several colors, ready to put a view behind.",
+        "about": "Empty windows. Put your own view behind.",
         "cost": "Free",
         "rules": "Edits and streaming are fine. Keep the ArgamaWitch credit, don't resell or hand out the files."
     },
     "https://susuawooofficial.wixsite.com/susuawoo/download": {
-        "about": "From Susu Awoo's site. The download page is gone.",
+        "about": "Space helmet and bath tub. Page is gone.",
         "note": "The page was missing when checked.",
         "dead": true
     },
     "https://ko-fi.com/s/8527ae78a8": {
-        "about": "Animated pastel city screen for just chatting.",
+        "about": "Moving pastel city for just chatting.",
         "cost": "Pay what you want",
         "rules": "Change it however you like."
     },
     "https://argamawitch.booth.pm/items/2644633": {
-        "about": "Long desks in plain colors and polka dots to sit behind.",
+        "about": "Long desks to sit behind. Plain or polka dots.",
         "cost": "Free",
         "rules": "Edits and streaming are fine. Keep the ArgamaWitch credit, don't resell or hand out the files."
     },
     "https://ko-fi.com/s/9641678f6e": {
-        "about": "19 PNG boba cups, pride and plain.",
+        "about": "19 boba cups, pride and plain.",
         "cost": "Pay what you want",
         "rules": "Credit is nice but not needed."
     },
     "https://www.catboymech.com/furniture": {
-        "about": "From CatBoyMech's site, which isn't online anymore.",
+        "about": "Couch, bed, amogus stand. Site's gone.",
         "note": "The site was down when checked.",
         "dead": true
     },
     "https://x.com/usanekomemory/status/1369989550500503554": {
-        "about": "Magic circle that makes it look like you got summoned to another world. The post links to a free Booth download.",
+        "about": "Get summoned like an isekai protagonist.",
         "cost": "Free"
     },
     "https://x.com/maruu_snk/status/1790693667478569078": {
-        "about": "Chat box styled after Persona 3 and 5. Shows chat and events on YouTube, chat only on Twitch.",
+        "about": "Persona 3 and 5 style chat box.",
         "cost": "Free"
     },
     "https://x.com/CindryShoo/status/1416964003562020864": {
-        "about": "Hand drawn head patting gif to put over your model.",
+        "about": "A hand that pats your head.",
         "cost": "Free"
     },
     "https://www.catboymech.com/tables": {
-        "about": "From CatBoyMech's site, which isn't online anymore.",
+        "about": "A table. Site's gone.",
         "note": "The site was down when checked.",
         "dead": true
     },
     "https://twitter.com/rainy_wren/status/1359218775153758209": {
-        "about": "3 sets of pronouns in 5 colors and 2 fonts. PNGs, plus a PSD to make your own.",
+        "about": "Pronoun tags. 5 colors, or make your own.",
         "cost": "Free",
         "rules": "Free to use and edit."
     },
     "https://lualucky.itch.io/concert-overlay": {
-        "about": "A crowd waving light sticks that reacts to your Twitch chat. You can swap the art.",
+        "about": "Crowd with light sticks that reacts to chat. Not updated anymore.",
         "runs": "Windows",
-        "note": "No longer supported. Some Twitch features, like subs, stopped working."
+        "note": "No longer supported. Some Twitch features, like subs, stopped working.",
+        "old": true
     },
     "https://twitter.com/eieruga/status/1664707222201421827": {
-        "about": "17 animated pride flags with changeable skin tones, with or without the arm. Download is on Ko-fi.",
+        "about": "17 moving pride flags. Hand optional.",
         "cost": "Free"
     },
     "https://argamawitch.booth.pm/items/2642600": {
-        "about": "Shelves in a few colors, plus small things to put on them.",
+        "about": "Shelves and stuff to put on them.",
         "cost": "Free",
         "rules": "Edits and streaming are fine. Keep the ArgamaWitch credit, don't resell or hand out the files."
     },
     "https://boosty.to/melanonion/posts/93013fd8-5b96-4ae4-bbf9-0547d0450d68": {
-        "about": "Chatting and game screens in the Nier menu style, 1920 x 1080 PNGs.",
+        "about": "Nier menu look. Chatting and game screens.",
         "cost": "Free",
         "rules": "Credit magical spork. No edits, no selling."
     },
     "https://twitter.com/yukke_iri/status/1426763508994101250": {
-        "about": "Light stick to cheer someone on. Pink, red and blue, and you can recolor it.",
+        "about": "Light stick. 3 colors, or recolor it.",
         "cost": "Free"
     },
     "https://boosty.to/kkohannya/posts/ace36448-47da-4248-8fd0-b02603e34021": {
-        "about": "Japanese pub table and food as one layered PSD, 55 MB.",
+        "about": "Japanese pub table with food. One big PSD.",
         "cost": "Free",
         "rules": "Credit @kkohannya if someone asks."
     },
     "https://ko-fi.com/s/d540d79c98": {
-        "about": "Wine glass, detective desk lamp and coat rack as PNGs.",
+        "about": "Desk lamp, coat rack and a wine glass.",
         "cost": "Pay what you want",
         "rules": "Don't edit them or claim them as yours."
     },
     "https://twitter.com/1009Nanamu/status/1355510785485594625": {
-        "about": "Drawn sofa to sit your character on.",
+        "about": "Sofa to sit your model on.",
         "cost": "Free",
         "rules": "Commercial use and edits are fine. Don't share again, and remove the artist's ID from the picture."
     },
     "https://argamawitch.booth.pm/items/2642556": {
-        "about": "Long curtains, see-through or colored.",
+        "about": "Long curtains. See-through or colored.",
         "cost": "Free",
         "rules": "Edits and streaming are fine. Keep the ArgamaWitch credit, don't resell or hand out the files."
     },
     "https://commons.nicovideo.jp/material/nc244944": {
-        "about": "Desk top with a mic, tea, beer and cake. PNG, 1400 x 750.",
+        "about": "Desk with mic, tea, beer and cake.",
         "cost": "Free",
         "rules": "Edit freely. Monetized streams are fine for individuals."
     },
     "https://twitter.com/MagicalMeily/status/1664171313441939458": {
-        "about": "Pride flags with a hand, 7 skin tones, or just the flag. Download is on Ko-fi.",
+        "about": "Pride flags. 7 skin tones, or no hand.",
         "cost": "Free"
     },
     "https://booth.pm/en/items/3423407": {
-        "about": "Cat, bunny, paw, chick and bear cushions, 10 of each.",
+        "about": "Animal floor cushions. 10 of each.",
         "cost": "Free",
         "rules": "Recolor them if you want."
     },
     "https://sozaino.site/archives/28177": {
-        "about": "Sparkly tree and present backgrounds in 8 versions.",
+        "about": "Sparkly tree and presents. 8 versions.",
         "cost": "Free",
         "note": "The site is in Japanese."
     },
     "https://x.com/magmel_info/status/1366070669658574849": {
-        "about": "Retro rose pattern in 4 colors.",
+        "about": "Retro roses. 4 colors.",
         "cost": "Free"
     },
     "https://shiratamashiro0.booth.pm/items/7755353": {
-        "about": "Snow falling outside a window, animated, 1920 x 1080. There's a vertical one too.",
+        "about": "Snow outside a window. It moves.",
         "cost": "Free, 500 yen to support",
         "rules": "Fine for monetized channels. The free version asks you to like and repost. Don't resell or share again."
     },
     "https://sozaino.site/": {
-        "about": "A whole site of cute backgrounds and patterns.",
+        "about": "A whole site of cute patterns.",
         "note": "The site is in Japanese."
     },
     "https://x.com/_orenjipen/status/1822205135914742260": {
-        "about": "Ice cream set with everything from a wallpaper to a stream overlay.",
+        "about": "Ice cream set, wallpaper to overlay.",
         "cost": "Free",
         "rules": "Credit needed."
     },
     "https://x.com/akasaka_ituka/status/1418367396964802560": {
-        "about": "Loose, painterly backgrounds the artist made while trying out styles.",
+        "about": "Loose, painted looking backgrounds.",
         "cost": "Free"
     },
     "https://x.com/FreyaAmari/status/1403135090331426819": {
-        "about": "Soft heart backgrounds in yellow and pink.",
+        "about": "Soft hearts, yellow and pink.",
         "cost": "Free"
     },
     "https://x.com/konohana0812/status/1994370061633781792": {
-        "about": "Snowflake background in 4 colors, 1920 x 1080.",
+        "about": "Snowflakes. 4 colors.",
         "cost": "Free",
         "rules": "Free to use however you like."
     },
     "https://ko-fi.com/s/4567b16871": {
-        "about": "Animated lotus screens for chatting and screen sharing.",
+        "about": "Moving lotus screens for chatting and screen share.",
         "cost": "Pay what you want",
         "rules": "Recolors and logos are fine. Credit awigui, don't resell or share again."
     },
     "https://x.com/FreyaAmari/status/1428573268756344842": {
-        "about": "Lace pattern backgrounds.",
+        "about": "Lace patterns.",
         "cost": "Free",
         "rules": "Credit appreciated."
     },
     "https://ko-fi.com/s/319260dcd7": {
-        "about": "Soft moving sparkles in pink and lime. 2 GIFs and 2 MP4s that loop.",
+        "about": "Moving sparkles, pink or lime. Loops.",
         "cost": "Pay what you want"
     },
     "https://twitter.com/Lucylooses/status/1382755607405502464": {
-        "about": "Purple sky background.",
+        "about": "Purple sky.",
         "cost": "Free",
         "rules": "Edits are fine, credit is optional."
     },
     "https://x.com/magmel_info/status/1369681048867467264": {
-        "about": "Burger pattern in 4 colors.",
+        "about": "Burgers. 4 colors.",
         "cost": "Free"
     },
     "https://x.com/bunny_sozai/status/1427362414811500562": {
-        "about": "Pastel background with dripping paint.",
+        "about": "Pastel with dripping paint.",
         "cost": "Free",
         "rules": "Commercial use is fine. The artist asks for a follow and repost. Don't share again or claim it as yours."
     },
     "https://x.com/kentax/status/1316755361173434370": {
-        "about": "Simple striped backgrounds made for VTubers.",
+        "about": "Plain stripes.",
         "cost": "Free"
     },
     "https://x.com/kona_x_taros/status/1401425294645370880": {
-        "about": "Dreamy, cute sky background.",
+        "about": "Dreamy sky.",
         "cost": "Free",
         "rules": "Free to use."
     },
     "https://x.com/rainahri/status/1423865677836808198": {
-        "about": "Mixed pattern background.",
+        "about": "Mixed patterns. Post is gone.",
         "note": "The post was gone when checked.",
         "dead": true
     },
     "https://ko-fi.com/s/77a0565700": {
-        "about": "Animated Christmas tree in the snow.",
+        "about": "Moving Christmas tree in the snow.",
         "cost": "Pay what you want",
         "rules": "Recolors and logos are fine. Credit awigui, don't resell or share again."
     },
     "https://x.com/bunny_sozai/status/1417761765266534401": {
-        "about": "Dreamy pastel clouds and moon.",
+        "about": "Pastel clouds and moon.",
         "cost": "Free",
         "rules": "Commercial use is fine. The artist asks for a follow and repost. Don't share again or claim it as yours."
     },
     "https://x.com/FreyaAmari/status/1404185374113550338": {
-        "about": "Plaid backgrounds with hearts. The HD version is on Ko-fi.",
+        "about": "Plaid with hearts. HD one's on Ko-fi.",
         "cost": "Free"
     },
     "https://x.com/mayoosauce/status/1822279294183223782": {
-        "about": "Pink stream layout set. The Ko-fi link is under the post.",
+        "about": "Pink stream layout. Link's under the post.",
         "cost": "Free"
     },
     "https://x.com/KurosakiSumire/status/1364602576096927744": {
@@ -579,45 +592,135 @@
         "rules": "Credit appreciated."
     },
     "https://vgen.co/noemi_lan459/product/animated-overlay-christmas-night/08416c8b-bdec-4102-832a-493774202dd8": {
-        "about": "5 animated screens with a snowy fireplace, plus a separate chat box.",
+        "about": "5 moving fireplace screens, plus a chat box.",
         "cost": "Pay what you want",
         "rules": "Recolors and logos are fine. Credit appreciated."
     },
     "https://vgen.co/ArtNailum/product/free-christmas-background/f213e57f-b90c-4fa5-ae1c-f14fde69e555": {
-        "about": "Cozy 3D Christmas rooms from 2022 and 2023.",
+        "about": "Cozy 3D Christmas rooms.",
         "cost": "Pay what you want"
     },
     "https://min-chi.material.jp/category/fm/bg_c/": {
-        "about": "Realistic scenes like classrooms, stations, streets and shrines, mostly in sets of 3 or 4.",
+        "about": "Realistic places. Classrooms, stations, streets, shrines.",
         "note": "The site is in Japanese."
     },
     "https://x.com/FreyaAmari/status/1402064747873329152": {
-        "about": "Purple backgrounds. The download is on Ko-fi.",
+        "about": "Purple. Download's on Ko-fi.",
         "cost": "Free"
     },
     "https://x.com/bunny_sozai/status/1427743687430209543": {
-        "about": "One plain color with a cute frame around it.",
+        "about": "One plain color, cute frame.",
         "cost": "Free",
         "rules": "Commercial use is fine. The artist asks for a follow and repost. Don't share again or claim it as yours."
     },
     "https://x.com/YuiAnzu_VTuber/status/1368261646225932289": {
-        "about": "Stripe and circle backgrounds. The download link is in the post.",
+        "about": "Stripes and circles. Link's in the post.",
         "cost": "Free",
         "rules": "Reposts appreciated."
     },
     "https://argamawitch.booth.pm/items/2642427": {
-        "about": "Simple patterned room backgrounds in lots of colors.",
+        "about": "Simple rooms, lots of colors.",
         "cost": "Free",
         "rules": "Edits and streaming are fine. Keep the ArgamaWitch credit, don't resell or hand out the files."
     },
     "https://ko-fi.com/s/841f84f061": {
-        "about": "Animated Christmas room.",
+        "about": "Moving Christmas room.",
         "cost": "Pay what you want",
         "rules": "Credit @scennique25. Don't share again."
     },
     "https://x.com/konohana0812/status/2003008962749415843": {
-        "about": "Red and blue snow ornaments.",
+        "about": "Red and blue ornaments. Post is gone.",
         "note": "The post was gone when checked.",
         "dead": true
+    },
+    "https://apps.apple.com/jp/app/%E3%83%9B%E3%83%AD%E3%83%A9%E3%82%A4%E3%83%96-hololive/id1288450594": {
+        "about": "Hololive's own app. iPhone only."
+    },
+    "https://sadwhale-studios.itch.io/spud-keyboard-and-mouse": {
+        "about": "Hands on a keyboard and mouse. They move when you do."
+    },
+    "http://customcast.jp/": {
+        "about": "Phone app. Make an anime character and use it."
+    },
+    "https://apps.apple.com/us/app/face-cap-motion-capture/id1373155478": {
+        "about": "iPhone face tracking. Paid."
+    },
+    "https://sites.google.com/site/vhitogata/": {
+        "about": "Webcam moves your 3D character. Free."
+    },
+    "http://deatrathias.net/TW/": {
+        "about": "3D tracking app. Free."
+    },
+    "https://booth.pm/ja/search/VRoid%E7%94%A8%E3%83%86%E3%82%AF%E3%82%B9%E3%83%81%E3%83%A3?max_price=0": {
+        "about": "Free VRoid clothes and textures, from Japan's big fan shop."
+    },
+    "https://ko-fi.com/toxiibb/shop": {
+        "about": "Heart overlay and background."
+    },
+    "https://drive.google.com/drive/folders/1H3ec_oHjaEJ-HwD_vb2-lohi29zMtcD6": {
+        "about": "BLÅHAJ. You need one."
+    },
+    "https://drive.google.com/drive/folders/15QRN58-3MGLu27qLal3t1boHEQ5W_C9r": {
+        "about": "Dragon plushies. Lots of them."
+    },
+    "https://drive.google.com/drive/folders/1nphgEvrX1F4IpNrv22D8_NO88T_3fget": {
+        "about": "Korpo plushies from FFXIV."
+    },
+    "https://drive.google.com/drive/folders/1j4yrUXlbrbX-8dhC_Ssyz3Z41CO2H8E0": {
+        "about": "Kotatsu with food on it."
+    },
+    "https://drive.google.com/drive/folders/1ZWjz6CO6ddXcveaJdLHRIAENTzv7Waui": {
+        "about": "Figurine base to stand your model on."
+    },
+    "https://drive.google.com/file/d/1le4vpOwHVFATPu3jxvGpSV62nlZ5rcVr/view": {
+        "about": "LGBTQ+ drinks."
+    },
+    "https://drive.google.com/drive/folders/1-6BJ89tBOfissZ-fxZWdedPxxvRuNq4n": {
+        "about": "Plastic pool to sit in."
+    },
+    "https://onedrive.live.com/redir?resid=8F12C3701B86566B!1184&authkey=!AMgHu55awGgT9lc&e=pUP0wH": {
+        "about": "Froggy chair. That's it."
+    },
+    "https://drive.google.com/drive/folders/1dqCgfYhRhStsWNTZi1Hmal9CLpWT53Ny": {
+        "about": "A toilet. Yes."
+    },
+    "https://gumroad.com/aquapunk?sort=page_layout": {
+        "about": "So many tables."
+    },
+    "https://twitter.com/SWakahisa/status/1664410989276823552": {
+        "about": "Dragon plushies in pride colors."
+    },
+    "https://drive.google.com/drive/u/0/folders/1HeBVpmX5GnEJXVQ2V18i2m1_H2z1f_qz": {
+        "about": "Bath tub to sit in."
+    },
+    "https://drive.google.com/drive/folders/1MO7S8bWJcuslEKj4T0h_5Zmnrth_vbIq": {
+        "about": "Light sticks for your concert."
+    },
+    "https://drive.google.com/drive/folders/17E_BiHEPEE1W94sXZAR3_w3c-aBy-hUn": {
+        "about": "Pride fairy lights to hang up."
+    },
+    "https://drive.google.com/drive/folders/13KaNEyUpAtBJ7mOr4e8yF2v_Y4o4_ao2": {
+        "about": "Table with a cloth on it."
+    },
+    "https://drive.google.com/drive/folders/1oFjV3WXRt2TEbdxKdcJsrQyyyGVqtIWM": {
+        "about": "Glowsticks for your concert stream."
+    },
+    "https://drive.google.com/drive/folders/1sVtdoHtpm_coevyGkeoSvldpxCesuk31": {
+        "about": "A trash can."
+    },
+    "https://drive.google.com/drive/folders/1-4Lvb0fs4VWdxmUKIs4W56bsnKi5Lkbb": {
+        "about": "Crystal ball on a pillow. Tell some fortunes."
+    },
+    "https://sozaino.site/archives/28127": {
+        "about": "Christmas tree and ornaments. A few colors."
+    },
+    "https://pbs.twimg.com/media/G7KR3SbbQAAlbHs?format=jpg&name=large": {
+        "about": "Gingerbread man cookies."
+    },
+    "https://sozaino.site/archives/28015": {
+        "about": "Checks, snow and stars. A few colors."
+    },
+    "https://drive.google.com/drive/folders/1jqBADprRAVABIxiy_lqmFUcr5G5lmnQT": {
+        "about": "Pretty backgrounds by Zenith."
     }
 }
